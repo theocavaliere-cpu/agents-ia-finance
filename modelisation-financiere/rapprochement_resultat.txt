@@ -1,0 +1,54 @@
+OK    Contrôles internes | BP : 9 tests
+OK    Contrôles internes | Budget : 10 tests
+OK    Contrôles internes | Valorisation : 9 tests
+OK    Contrôles internes | LBO : 11 tests
+OK    Contrôles internes | RevOps : 11 tests
+OK    BP | Synthèse CA = compte de résultat
+OK    BP | Synthèse EBITDA = compte de résultat
+OK    BP | Synthèse FCF = flux de trésorerie
+OK    BP | Bilan équilibré
+OK    BP | Trésorerie flux = bilan
+OK    BP | Immobilisations : tableau = bilan
+OK    Budget ↔ BP | Budget 2026 Chiffre d'affaires = BP 2026
+OK    Budget ↔ BP | Budget 2026 Marge brute = BP 2026
+OK    Budget ↔ BP | Budget 2026 Charges externes = BP 2026
+OK    Budget ↔ BP | Budget 2026 Impôts et taxes = BP 2026
+OK    Budget ↔ BP | Budget 2026 Charges de personnel = BP 2026
+OK    Budget ↔ BP | Budget 2026 EBITDA = BP 2026
+OK    Budget ↔ BP | Effectif budget = BP 2026
+OK    Budget ↔ BP | Trésorerie au 1er janvier = bilan BP 2025
+OK    Budget ↔ BP | Créances d'ouverture (CA nov.-déc. 2025) = bilan BP 2025
+OK    Budget ↔ BP | Fournisseurs d'ouverture = bilan BP 2025
+OK    Budget ↔ BP | Investissements 2026 = BP
+OK    Budget ↔ BP | Dividendes 2026 = BP
+OK    Budget ↔ BP | Échéances d'emprunt 2026 = BP (capital + intérêts)
+OK    Valorisation ↔ BP | CA 2025-2030 = BP
+OK    Valorisation ↔ BP | EBITDA 2025-2030 = BP
+OK    Valorisation ↔ BP | Investissements 2026-2030 = BP
+OK    Valorisation ↔ BP | Dette et trésorerie au 31/12/2025 = bilan BP
+OK    Valorisation | Synthèse DCF = onglet DCF
+OK    LBO ↔ BP | CA 2025-2030 (central) = BP
+OK    LBO ↔ BP | EBITDA 2025-2030 (central) = BP
+OK    LBO ↔ BP | CA, EBITDA, trésorerie et dette de la cible 2025 = BP
+OK    LBO ↔ BP | Investissement de capacité 2027 = BP
+OK    LBO ↔ BP | Ligne d'investissement = nouvel emprunt du BP
+OK    LBO ↔ Valorisation | EBITDA 2025 identique
+OK    RevOps | Commerciaux = prises de commandes
+OK    RevOps | Sources = prises de commandes
+OK    RevOps | Transfo., panier, cycle : total commerciaux = total sources = indicateurs
+OK    RevOps | Entonnoir = pipeline ouvert
+OK    Bibliothèque | 1. CA = BP
+OK    Bibliothèque | 2. Marge d'EBITDA = BP
+OK    Bibliothèque | 3. Budget par trimestre = budget
+OK    Bibliothèque | 3. Réel / atterrissage par trimestre = atterrissage
+OK    Bibliothèque | 4. Ventes et prestations = BP
+OK    Bibliothèque | 6. EBITDA Bridge : arrivée = EBITDA 2026 du BP
+OK    Bibliothèque | 7. Trésorerie mensuelle = budget
+OK    Bibliothèque | 8. Scénario central = BP
+OK    Bibliothèque | 9. Répartition = CA 2026 du BP
+OK    Bibliothèque | 11. Objectifs et réalisé = RevOps
+OK    Bibliothèque | 12. Fourchettes = valorisation
+OK    Bibliothèque | 12. EBITDA des multiples = valorisation
+OK    Bibliothèque | 12. Multiples de la fourchette retenue = valorisation
+
+52 rapprochements OK sur 52

@@ -1,0 +1,55 @@
+# Agents IA pour la finance d'entreprise
+
+**Français** · [English](README.en.md)
+
+Ce dépôt présente les résultats de mes agents, construits avec Claude Code : modélisation financière, analyse et pilotage FP&A. Ils automatisent les tâches répétitives, ce qui laisse plus de temps pour l'analyse. Chaque livrable est relu et validé par un humain.
+
+## Qui suis-je
+
+Théo Cavalière, consultant M&A, FP&A, RevOps et Salesforce (Synesis Consulting).
+
+- 5 ans d'analyste en fusions-acquisitions chez Oaklins (Toulouse) : plus de 25 opérations de PME et d'ETI, en sell-side et en buy-side. J'ai réalisé plus de 50 business plans, ainsi que des modèles de LBO et de valorisation.
+- Administrateur Salesforce certifié.
+- Création d'agents spécialisés pour automatiser des tâches et rendre les processus beaucoup plus performants.
+
+## Les agents
+
+| Agent | Entrée | Sortie | Dossier |
+|---|---|---|---|
+| **Modélisation financière** | Hypothèses, ou comptes historiques du client | Classeurs Excel en formules : business plan (3 états reliés), LBO, valorisation, budget et reporting mensuel, tableau de bord RevOps | [`modelisation-financiere/`](modelisation-financiere) |
+| **Diagnostic FEC** | FEC (fichier des écritures comptables) | Diagnostic financier : comptes reconstitués, BFR et délais, trésorerie mensuelle, balance âgée, anomalies à justifier, EBITDA retraité. Une note de synthèse l'accompagne | [`diagnostic-fec/`](diagnostic-fec) |
+| **Revue du pipeline** | Deux exports Salesforce des opportunités, à une semaine d'écart, et les objectifs | Revue hebdomadaire : prévision par commercial, alertes de saisie, bridge du pipeline. Une note de réunion l'accompagne | [`revue-pipeline/`](revue-pipeline) |
+| **Budget vs réel** | FEC de l'exercice en cours et budget mensuel par poste | Écarts du mois et du cumul, décomposés en effet volume, effet prix et nouvelles charges. Un commentaire de gestion l'accompagne | [`budget-reel/`](budget-reel) |
+| **Atterrissage** | FEC de l'exercice en cours et budget (ou business plan) | Prévision de fin d'année recalée sur le réel, en scénarios bas, central et haut, avec un export vers le business plan | [`atterrissage/`](atterrissage) |
+| **Trésorerie à 13 semaines** | FEC (factures ouvertes, délais observés), budget et échéancier | Prévision glissante semaine par semaine, alertes sous le seuil, créances en retard et douteuses, leviers | [`tresorerie-13-semaines/`](tresorerie-13-semaines) |
+| **Reporting mensuel** | FEC de l'exercice en cours et budget | Pack de la direction : indicateurs, compte de résultat, trésorerie et commentaires, sous Excel et sous PowerPoint | [`reporting-mensuel/`](reporting-mensuel) |
+
+Chaque sortie se contrôle elle-même. Chaque classeur a un onglet « Contrôles », et ses chiffres sont rapprochés de modèles de référence. D'autres agents seront ajoutés.
+
+![Business plan : compte de résultat](<captures/03 - Business plan - Compte de résultat.png>)
+
+![Diagnostic FEC : synthèse](<captures/22 - Agent Diagnostic FEC - Synthèse.png>)
+
+![Trésorerie à 13 semaines : synthèse](<captures/30 - Agent Trésorerie 13 semaines - Synthèse.png>)
+
+![Reporting mensuel : tableau de bord](<captures/32 - Agent Reporting mensuel - Tableau de bord.png>)
+
+Les 35 captures se trouvent dans [`captures/`](captures).
+
+## Comment ça marche
+
+- Les agents tournent en local, avec Claude Code.
+- Ils partent d'exports standards : FEC, exports Salesforce, budget en CSV, comptes fournis par le client.
+- Ils produisent un classeur Excel en formules, avec son mode d'emploi et ses contrôles, et une note de synthèse. Le reporting y ajoute une présentation PowerPoint.
+- Chaque sortie est rapprochée de chiffres de référence, puis relue avant d'être envoyée.
+- Le code des agents n'est pas publié. Ce dépôt montre ce qu'ils produisent sur des données fictives.
+
+## Données
+
+Ce dépôt est un **banc d'essai sur données fictives**. Tous les exemples portent sur une société inventée, « Société X », et ne contiennent aucune donnée de client. Les données d'entrée des agents de pilotage se trouvent dans [`exemple-2026/`](exemple-2026) : un FEC de janvier à octobre 2026, le budget, l'effectif et l'échéancier.
+
+En mission, les données du client sont traitées en local. Elles ne passent dans un outil d'IA qu'avec l'accord écrit du client.
+
+## Licence
+
+Tous droits réservés : voir [LICENSE](LICENSE). Le dépôt est public pour être consulté. Toute réutilisation demande mon accord écrit.

@@ -1,0 +1,11 @@
+OK  CA d'octobre (budget, réel)    attendu 528.7 / 532.0  obtenu 528.7 / 532.0   modèle : Synthèse G10:H10
+OK  Marge brute d'octobre          attendu 261.2 / 262.2  obtenu 261.2 / 262.2   modèle : Synthèse G13:H13
+OK  EBITDA d'octobre               attendu 76.7 / 76.5  obtenu 76.7 / 76.5   modèle : Synthèse G17:H17
+OK  CA cumulé (budget, réel)       attendu 4341.0 / 4251.8  obtenu 4341.0 / 4251.8   modèle : Synthèse L10:M10
+OK  Marge brute cumulée            attendu 2144.2 / 2093.4  obtenu 2144.2 / 2093.4   modèle : Synthèse L13:M13
+OK  EBITDA cumulé                  attendu 363.5 / 326.1  obtenu 363.5 / 326.1   modèle : Synthèse L17:M17
+OK  Effets volume, taux (cumul)    attendu -44.1 / -6.8  obtenu -44.1 / -6.8   modèle : Synthèse H22:H23
+OK  Hors budget (janv. à oct.)     attendu 0.0 / 0.0 / 0.0 / 0.0 / 0.0 / -4.8 / 0.0 / 0.0 / 0.0 / 0.0  obtenu 0.0 / 0.0 / 0.0 / 0.0 / 0.0 / -4.8 / 0.0 / 0.0 / 0.0 / 0.0   défaut planté : séminaire de juin, 4,8 k€ (6257)
+OK  Autres ch. ext. + hors budget  attendu -5.9 / -5.1 / -7.5 / -8.3 / -5.8 / -6.8 / -5.9 / -4.8 / -7.5 / -9.3  obtenu -5.9 / -5.1 / -7.5 / -8.3 / -5.8 / -6.8 / -5.9 / -4.8 / -7.5 / -9.3   modèle : Réel ligne 18, janvier à octobre
+OK  Contrôles                      attendu OK  obtenu OK   
+10/10 rapprochements OK

@@ -1,0 +1,10 @@
+OK  Chiffre d'affaires       attendu   5020  obtenu 5020
+OK  Ventes de marchandises   attendu   3980  obtenu 3980
+OK  Production vendue        attendu   1040  obtenu 1040
+OK  EBITDA                   attendu    485  obtenu 485
+OK  Résultat net             attendu    266  obtenu 266
+OK  BFR d'exploitation       attendu    430  obtenu 430
+OK  Trésorerie               attendu    570  obtenu 570
+OK  Dette nette              attendu   -210  obtenu -210
+OK  Contrôles                attendu     OK  obtenu OK
+9/9 rapprochements OK

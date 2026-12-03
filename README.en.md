@@ -1,0 +1,55 @@
+# AI agents for corporate finance
+
+[Français](README.md) · **English**
+
+This repository shows what my agents produce. I built them with Claude Code for financial modeling, analysis and FP&A. They automate the repetitive parts of the work, which leaves more time for analysis. A human reviews and approves every deliverable.
+
+## About me
+
+Théo Cavalière, M&A, FP&A, RevOps & Salesforce consultant (Synesis Consulting).
+
+- 5 years as an M&A analyst at Oaklins (Toulouse): 25+ deals for SMEs and mid-caps, sell-side and buy-side. I built 50+ business plans, as well as LBO and valuation models.
+- Certified Salesforce Administrator.
+- I build specialized agents that automate tasks and make processes much more efficient.
+
+## The agents
+
+| Agent | Input | Output | Folder |
+|---|---|---|---|
+| **Financial modeling** | Assumptions, or the client's historical accounts | Excel workbooks driven by formulas: business plan (three linked statements), LBO, valuation, monthly budget and reporting, RevOps dashboard | [`modelisation-financiere/`](modelisation-financiere) |
+| **FEC diagnostic** | FEC (the French export of all accounting entries) | Financial diagnostic: rebuilt accounts, working capital and payment terms, monthly cash, aged receivables, anomalies to explain, adjusted EBITDA. A summary note comes with it | [`diagnostic-fec/`](diagnostic-fec) |
+| **Pipeline review** | Two Salesforce opportunity exports taken one week apart, plus targets | Weekly review: forecast per sales rep, data-entry alerts, pipeline bridge. A meeting note comes with it | [`revue-pipeline/`](revue-pipeline) |
+| **Budget vs actual** | Year-to-date FEC and monthly budget by line item | Month and year-to-date variances, split into volume, price and new-cost effects. A management commentary comes with it | [`budget-reel/`](budget-reel) |
+| **Landing forecast** | Year-to-date FEC and budget (or business plan) | Year-end forecast rebased on actuals, with low, central and high scenarios and an export to the business plan | [`atterrissage/`](atterrissage) |
+| **13-week cash forecast** | FEC (open invoices, observed payment terms), budget and payment schedule | Rolling weekly forecast, alerts below the threshold, late and doubtful receivables, levers | [`tresorerie-13-semaines/`](tresorerie-13-semaines) |
+| **Monthly reporting** | Year-to-date FEC and budget | Management pack: KPIs, P&L, cash and commentary, in Excel and PowerPoint | [`reporting-mensuel/`](reporting-mensuel) |
+
+Every output checks itself: each workbook has a controls tab, and its figures are reconciled with reference models. More agents will be added.
+
+![Business plan: income statement](<captures/03 - Business plan - Compte de résultat.png>)
+
+![FEC diagnostic: summary](<captures/22 - Agent Diagnostic FEC - Synthèse.png>)
+
+![13-week cash forecast: summary](<captures/30 - Agent Trésorerie 13 semaines - Synthèse.png>)
+
+![Monthly reporting: dashboard](<captures/32 - Agent Reporting mensuel - Tableau de bord.png>)
+
+All 35 screenshots are in [`captures/`](captures). The workbooks themselves are in French.
+
+## How it works
+
+- The agents run locally, with Claude Code.
+- They start from standard exports: FEC, Salesforce exports, a CSV budget, or accounts supplied by the client.
+- They produce an Excel workbook driven by formulas, with a user guide and controls, plus a summary note. The reporting agent adds a PowerPoint deck.
+- Every output is reconciled with reference figures, then reviewed before it is sent.
+- The agents' code is not published. This repository shows what they produce on fictitious data.
+
+## Data
+
+This repository is a **test bench on fictitious data**. Every example uses a made-up company ("Société X") and contains no client data. The inputs of the FP&A agents are in [`exemple-2026/`](exemple-2026): a FEC from January to October 2026, the budget, the headcount and the payment schedule.
+
+On client work, the data stays on a local machine. It goes into an AI tool only with the client's written consent.
+
+## License
+
+All rights reserved: see [LICENSE](LICENSE). The repository is public for viewing only. Any reuse requires my written consent.

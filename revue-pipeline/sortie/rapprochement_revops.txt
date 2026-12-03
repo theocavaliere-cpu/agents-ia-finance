@@ -1,0 +1,10 @@
+OK  Gagné 2026 (k€)              attendu   1381.6  obtenu 1381.6   RevOps : prises de commandes de l'exercice
+OK  Objectif de l'équipe (k€)    attendu     1800  obtenu 1800   RevOps : 450 + 350 + 450 + 550
+OK  Atteinte de l'objectif       attendu   0.7676  obtenu 0.7676   RevOps : 76,8 %
+OK  Pipeline ouvert (k€)         attendu   1657.4  obtenu 1657.4   RevOps 1 869,5 k€ moins 212.1 k€ effacés (OPP-0102, OPP-0117)
+OK  Opportunités ouvertes        attendu       30  obtenu 30   RevOps : 30 affaires ouvertes
+OK  Dates de clôture dépassées   attendu        5  obtenu 5   défaut planté
+OK  Probabilités modifiées       attendu        3  obtenu 3   défaut planté
+OK  Montants non saisis          attendu        2  obtenu 2   défaut planté
+OK  Contrôles                    attendu       OK  obtenu OK   
+9/9 rapprochements OK

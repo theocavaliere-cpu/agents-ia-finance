@@ -1,0 +1,13 @@
+OK  CA annuel (central)                  attendu   5463.61  obtenu   5463.61   modèle, Prévision S10
+OK  Marge brute annuelle (central)       attendu   2694.62  obtenu   2694.62   modèle, Prévision S13
+OK  Charges externes, postes du budget   attendu   -560.29  obtenu   -560.29   modèle S19 moins le séminaire (-4.8 k€) passé hors budget
+OK  Charges hors budget (6257)           attendu      -4.8  obtenu      -4.8   FEC : séminaire de juin, compte 6257
+OK  EBITDA annuel (central)              attendu    547.82  obtenu    547.82   modèle, Prévision S24 (hors budget compris)
+OK  CA de novembre                       attendu    523.28  obtenu    523.28   modèle, Prévision Q10
+OK  CA de décembre                       attendu    688.53  obtenu    688.53   modèle, Prévision R10
+OK  CA réel cumulé à fin octobre         attendu    4251.8  obtenu    4251.8   modèle, Réel S10
+OK  EBITDA réel cumulé à fin octobre     attendu     326.1  obtenu     326.1   modèle, Réel S24
+OK  Scénario actif                       attendu   Central  obtenu   Central   les colonnes de mois portent le central
+OK  Contrôles                            attendu        OK  obtenu        OK   
+OK  EBITDA 2026 du BP = budget           attendu    587.97  obtenu    587.97   BP lu (Export BP) ; budget du modèle 587.97
+12/12 rapprochements OK

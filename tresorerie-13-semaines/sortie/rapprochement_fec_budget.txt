@@ -1,0 +1,12 @@
+OK  Trésorerie d'ouverture (k€)          attendu     117.66  obtenu 117.66   FEC : solde du compte 512 au 31/10
+OK  Factures clients ouvertes (k€)       attendu     885.67  obtenu 885.67   FEC : solde des comptes 411
+OK  Factures fournisseurs ouvertes (k€)  attendu    -418.59  obtenu -418.59   FEC : solde des comptes 401
+OK  Charges sociales à payer (k€)        attendu      -38.0  obtenu -38   FEC : solde du compte 431
+OK  Impôts et taxes à payer (k€)         attendu       -5.3  obtenu -5.3   FEC : solde du compte 447
+OK  Échéancier (k€)                      attendu     -80.18  obtenu -80.18   echeancier.csv : 7 lignes
+OK  Ventes nouvelles de novembre (k€)    attendu     528.71  obtenu 528.71   modèle de budget du portfolio, onglet Budget
+OK  Ventes nouvelles de décembre (k€)    attendu     695.67  obtenu 695.67   modèle de budget du portfolio, onglet Budget
+OK  Créances douteuses                   attendu FC25-0151 FC26-0072 FC26-0081  obtenu FC25-0151 FC26-0072 FC26-0081   défauts plantés : Delta Froid 2025, Hexa Logistique
+OK  Seuil d'alerte de l'exemple (k€)     attendu        200  obtenu 200   choix pour l'exemple (--seuil 200)
+OK  Contrôles                            attendu         OK  obtenu OK   
+11/11 rapprochements OK

@@ -1,0 +1,12 @@
+OK  CA d'octobre (budget ; réel)       attendu (528.7, 532)                       obtenu (528.7, 532.0)                     modèle : Synthèse G10, H10
+OK  CA cumulé (budget ; réel)          attendu (4341.0, 4251.8)                   obtenu (4341.0, 4251.8)                   modèle : Synthèse L10, M10
+OK  EBITDA d'octobre (budget ; réel)   attendu (76.7, 76.5)                       obtenu (76.7, 76.5)                       modèle : Synthèse G17, H17
+OK  EBITDA cumulé (budget ; réel)      attendu (363.5, 326.1)                     obtenu (363.5, 326.1)                     modèle : Synthèse L17, M17 (séminaire hors budget compris)
+OK  Atterrissage 2026 (CA ; EBITDA)    attendu (5463.6, 547.8)                    obtenu (5463.6, 547.8)                    modèle : Synthèse R10, R17
+OK  Trésorerie au 31/10/2026           attendu 117.7                              obtenu 117.7                              FEC : soldes des comptes 51 et 53
+OK  Créances clients au 31/10/2026     attendu 885.7                              obtenu 885.7                              FEC : soldes des comptes 411, 413, 416
+OK  Créances de plus de 90 jours       attendu FC25-0151, FC26-0072, FC26-0081    obtenu FC25-0151, FC26-0072, FC26-0081    défauts plantés (Hexa Logistique, Delta Froid)
+OK  Charge hors budget (6257, juin)    attendu (-4.8, -4.8)                       obtenu (-4.8, -4.8)                       défaut planté : séminaire sorti des autres charges
+OK  PowerPoint = classeur              attendu 91/91 chiffres                     obtenu 91/91 chiffres                     tuiles et compte de résultat des diapositives 3 et 4
+OK  Contrôles                          attendu OK                                 obtenu OK                                 onglet Contrôles
+11/11 rapprochements OK

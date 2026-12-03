@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Sorties de travail (classeurs régénérés, captures intermédiaires)
+out/
+shot/
+
+# Excel et Windows
+~$*
+Thumbs.db
+desktop.ini
+
+# Dépôt vitrine : le code des agents reste privé (filet de sécurité)
+*.py
+*.ps1
+*.psm1
+*.sh
+*.ipynb
+SKILL.md
+requirements.txt
+lib_data.json

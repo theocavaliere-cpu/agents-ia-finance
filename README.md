@@ -2,7 +2,7 @@
 
 **Français** · [English](README.en.md)
 
-Ce dépôt présente les résultats de mes agents, construits avec Claude Code : modélisation financière, analyse et pilotage FP&A. Ils automatisent les tâches répétitives, ce qui laisse plus de temps pour l'analyse. Chaque livrable est relu et validé par un humain.
+Ce dépôt présente les résultats de mes agents, construits avec Claude Code : modélisation financière, analyse et pilotage FP&A, administration Salesforce. Ils automatisent les tâches répétitives, ce qui laisse plus de temps pour l'analyse. Chaque livrable est relu et validé par un humain.
 
 ## Qui suis-je
 
@@ -23,6 +23,7 @@ Théo Cavalière, consultant M&A, FP&A, RevOps et Salesforce (Synesis Consulting
 | **Atterrissage** | FEC de l'exercice en cours et budget (ou business plan) | Prévision de fin d'année recalée sur le réel, en scénarios bas, central et haut, avec un export vers le business plan | [`atterrissage/`](atterrissage) |
 | **Trésorerie à 13 semaines** | FEC (factures ouvertes, délais observés), budget et échéancier | Prévision glissante semaine par semaine, alertes sous le seuil, créances en retard et douteuses, leviers | [`tresorerie-13-semaines/`](tresorerie-13-semaines) |
 | **Reporting mensuel** | FEC de l'exercice en cours et budget | Pack de la direction : indicateurs, compte de résultat, trésorerie et commentaires, sous Excel et sous PowerPoint | [`reporting-mensuel/`](reporting-mensuel) |
+| **Administrateur Salesforce** | Demande écrite et cahier des charges | Configuration Salesforce construite et testée en sandbox, puis livrée dans une org de test (avec l'approbation humaine de chaque lot sur le second banc). Testé sur des organisations fictives : 16 exigences sur 16, puis 65 points sur 66 | [`administration-salesforce/`](administration-salesforce) |
 
 Chaque sortie se contrôle elle-même. Chaque classeur a un onglet « Contrôles », et ses chiffres sont rapprochés de modèles de référence. D'autres agents seront ajoutés.
 
@@ -34,7 +35,7 @@ Chaque sortie se contrôle elle-même. Chaque classeur a un onglet « Contrôles
 
 ![Reporting mensuel : tableau de bord](<captures/32 - Agent Reporting mensuel - Tableau de bord.png>)
 
-Les 35 captures se trouvent dans [`captures/`](captures).
+Les 39 captures se trouvent dans [`captures/`](captures).
 
 ## Comment ça marche
 
@@ -46,7 +47,7 @@ Les 35 captures se trouvent dans [`captures/`](captures).
 
 ## Données
 
-Ce dépôt est un **banc d'essai sur données fictives**. Tous les exemples portent sur une société inventée, « Société X », et ne contiennent aucune donnée de client. Les données d'entrée des agents de pilotage se trouvent dans [`exemple-2026/`](exemple-2026) : un FEC de janvier à octobre 2026, le budget, l'effectif et l'échéancier.
+Ce dépôt est un **banc d'essai sur données fictives**. Tous les exemples portent sur des sociétés inventées (« Société X » ; Klaro et Equinoxe pour l'agent Salesforce, testé dans des organisations de test) et ne contiennent aucune donnée de client. Les données d'entrée des agents de pilotage se trouvent dans [`exemple-2026/`](exemple-2026) : un FEC de janvier à octobre 2026, le budget, l'effectif et l'échéancier.
 
 En mission, les données du client sont traitées en local. Elles ne passent dans un outil d'IA qu'avec l'accord écrit du client.
 

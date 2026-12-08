@@ -2,7 +2,7 @@
 
 [Français](README.md) · **English**
 
-This repository shows what my agents produce. I built them with Claude Code for financial modeling, analysis and FP&A. They automate the repetitive parts of the work, which leaves more time for analysis. A human reviews and approves every deliverable.
+This repository shows what my agents produce. I built them with Claude Code for financial modeling, analysis, FP&A and Salesforce administration. They automate the repetitive parts of the work, which leaves more time for analysis. A human reviews and approves every deliverable.
 
 ## About me
 
@@ -23,6 +23,7 @@ Théo Cavalière, M&A, FP&A, RevOps & Salesforce consultant (Synesis Consulting)
 | **Landing forecast** | Year-to-date FEC and budget (or business plan) | Year-end forecast rebased on actuals, with low, central and high scenarios and an export to the business plan | [`atterrissage/`](atterrissage) |
 | **13-week cash forecast** | FEC (open invoices, observed payment terms), budget and payment schedule | Rolling weekly forecast, alerts below the threshold, late and doubtful receivables, levers | [`tresorerie-13-semaines/`](tresorerie-13-semaines) |
 | **Monthly reporting** | Year-to-date FEC and budget | Management pack: KPIs, P&L, cash and commentary, in Excel and PowerPoint | [`reporting-mensuel/`](reporting-mensuel) |
+| **Salesforce admin** | Written request and specification | Salesforce configuration built and tested in a sandbox, then released to a test org (each batch approved by a human on the second bench). Tested on fictitious orgs: 16/16 requirements, then 65/66 points | [`administration-salesforce/`](administration-salesforce) |
 
 Every output checks itself: each workbook has a controls tab, and its figures are reconciled with reference models. More agents will be added.
 
@@ -34,7 +35,7 @@ Every output checks itself: each workbook has a controls tab, and its figures ar
 
 ![Monthly reporting: dashboard](<captures/32 - Agent Reporting mensuel - Tableau de bord.png>)
 
-All 35 screenshots are in [`captures/`](captures). The workbooks themselves are in French.
+All 39 screenshots are in [`captures/`](captures). The workbooks themselves are in French.
 
 ## How it works
 
@@ -46,7 +47,7 @@ All 35 screenshots are in [`captures/`](captures). The workbooks themselves are 
 
 ## Data
 
-This repository is a **test bench on fictitious data**. Every example uses a made-up company ("Société X") and contains no client data. The inputs of the FP&A agents are in [`exemple-2026/`](exemple-2026): a FEC from January to October 2026, the budget, the headcount and the payment schedule.
+This repository is a **test bench on fictitious data**. Every example uses made-up companies ("Société X"; Klaro and Equinoxe for the Salesforce agent, tested in test orgs) and contains no client data. The inputs of the FP&A agents are in [`exemple-2026/`](exemple-2026): a FEC from January to October 2026, the budget, the headcount and the payment schedule.
 
 On client work, the data stays on a local machine. It goes into an AI tool only with the client's written consent.
 

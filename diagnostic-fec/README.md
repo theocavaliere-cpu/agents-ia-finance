@@ -36,7 +36,7 @@ Principes :
 
 - Le FEC d'exemple, [`exemple/123456789FEC20251231.txt`](exemple/123456789FEC20251231.txt) (2 376 lignes), est généré pour reproduire l'exercice 2025 du business plan de l'[agent de modélisation](../modelisation-financiere).
 - 9 anomalies y sont plantées : un compte d'attente non soldé, un doublon fournisseur, une OD ronde passée un dimanche sans pièce, un client créditeur, une grosse facture au 31/12, une créance de 208 jours, une indemnité de rupture et des honoraires de litige.
-- Le diagnostic est rapproché du business plan : 9 rapprochements sur 9 sont OK ([résultat](sortie/rapprochement_bp.txt)).
+- Le diagnostic est rapproché du business plan : 21 rapprochements sur 21 sont OK ([résultat](sortie/rapprochement_bp.txt)).
 - Les sorties de l'exemple sont dans [`sortie/`](sortie), dont la [note](<sortie/Diagnostic FEC - Société X 2025.md>).
 
 ## Données du client
@@ -55,4 +55,4 @@ Le traitement se fait en local uniquement. Les écritures d'un client ne passent
 
 **FEC diagnostic agent.** It starts from a French company's FEC (the legally required export of all accounting entries). From the entries alone, it rebuilds the income statement and balance sheet, then computes working capital and DSO / DPO / DIO, monthly revenue and cash, aged receivables and customer concentration. It also flags anomalies to be explained and proposes EBITDA adjustments. The output is an 11-tab Excel workbook plus a summary note.
 
-**Test bench:** the example is a fictitious company's FEC with 9 planted anomalies. The diagnostic reconciles with the business plan of the modeling agent (9/9 OK). There is no client data, and the agent's code is not published.
+**Test bench:** the example is a fictitious company's FEC with 9 planted anomalies. The diagnostic reconciles with the business plan of the modeling agent (21/21 OK). There is no client data, and the agent's code is not published.

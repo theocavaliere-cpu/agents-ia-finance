@@ -1,0 +1,31 @@
+{
+  "source": "123456789FEC20261031.txt",
+  "cloture_jours": {
+    "1": 9,
+    "2": 8,
+    "3": 10,
+    "4": 8,
+    "5": 9,
+    "6": 10,
+    "7": 24,
+    "8": 27,
+    "9": 10,
+    "10": 9
+  },
+  "od_tardives": {
+    "IT26-03": 35,
+    "IT26-06": 38,
+    "IT26-09": 33
+  },
+  "fournisseur_lent": "Transports Garonne",
+  "delai_lent": [
+    28,
+    42
+  ],
+  "delai_autres": [
+    0,
+    4
+  ],
+  "objectif_cloture": 10,
+  "note": "Seules PieceDate (achats) et ValidDate changent ; montants, comptes et dates d'écriture = FEC source."
+}

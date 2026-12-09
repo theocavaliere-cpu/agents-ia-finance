@@ -7,4 +7,16 @@ OK  BFR d'exploitation       attendu    430  obtenu 430
 OK  Trésorerie               attendu    570  obtenu 570
 OK  Dette nette              attendu   -210  obtenu -210
 OK  Contrôles                attendu     OK  obtenu OK
-9/9 rapprochements OK
+OK  A1 compte d'attente 471          1 ligne(s) dans l'onglet Anomalies
+OK  A2 facture saisie deux fois      1 ligne(s) dans l'onglet Anomalies
+OK  A3 écriture un dimanche          1 ligne(s) dans l'onglet Anomalies
+OK  A4 montant rond sur une OD       1 ligne(s) dans l'onglet Anomalies
+OK  A5 écriture sans pièce (OD)      1 ligne(s) dans l'onglet Anomalies
+OK  A5 écriture sans pièce (banque)  1 ligne(s) dans l'onglet Anomalies
+OK  A6 client créditeur              1 ligne(s) dans l'onglet Anomalies
+OK  A7 facture importante le 31/12   1 ligne(s) dans l'onglet Anomalies
+OK  A8 rupture conventionnelle       1 ligne(s) dans l'onglet Retraitements
+OK  A8 litige                        1 ligne(s) dans l'onglet Retraitements
+OK  A9 facture de juin impayée       1 ligne(s) dans l'onglet Anomalies
+OK  Aucun point non planté
+21/21 rapprochements OK

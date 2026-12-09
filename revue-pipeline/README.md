@@ -17,7 +17,7 @@ L'agent prépare la revue hebdomadaire du pipeline commercial à partir de deux 
 ## Ce que fait l'agent
 
 - **Prévision par commercial** : gagné, commit, best case, puis atterrissage (gagné + commit) comparé à l'objectif.
-- **Alertes de saisie** sur les opportunités ouvertes : date de clôture dépassée, aucune activité depuis plus de 30 jours (seuil modifiable), prochaine étape vide, probabilité différente de celle de l'étape, montant non saisi.
+- **Alertes de saisie** sur les opportunités ouvertes : date de clôture dépassée, aucune activité depuis plus de 30 jours (seuil modifiable), prochaine étape vide, probabilité différente de celle de l'étape, montant non saisi, étape inconnue (absente de la table des probabilités).
 - **Bridge du pipeline** sur la semaine : affaires nouvelles, gagnées, perdues, avancées, reculées et repoussées, montants revus.
 - **Note de réunion** : les points clés, puis les opportunités à mettre à jour par commercial, avec l'action attendue.
 
@@ -32,7 +32,7 @@ L'onglet Alertes est fait pour être transmis aux commerciaux. Il ne montre à c
 - Les deux exports fictifs, du 23/11 et du 30/11/2026, sont dans [`exemple/`](exemple). Ils reprennent les 120 opportunités du tableau de bord RevOps de l'[agent de modélisation](../modelisation-financiere).
 - Des défauts y sont plantés : 5 clôtures dépassées, 6 affaires sans activité récente (dont 4 au-delà du seuil), 4 prochaines étapes vides, 3 probabilités modifiées à la main et 2 montants effacés.
 - La semaine compte aussi des mouvements : 4 affaires nouvelles, 2 gagnées, 1 perdue, 4 avancées, 2 reculées, 4 repoussées sur 2027 et 3 montants revus.
-- La revue est rapprochée du tableau de bord RevOps et des défauts plantés : 9 rapprochements sur 9 sont OK ([résultat](sortie/rapprochement_revops.txt)).
+- La revue est rapprochée du tableau de bord RevOps et des défauts plantés : 18 rapprochements sur 18 sont OK ([résultat](sortie/rapprochement_revops.txt)).
 - Les sorties sont dans [`sortie/`](sortie), dont la [note de réunion](<sortie/Revue pipeline - Société X 2026-11-30.md>).
 
 ## Données du client
@@ -51,10 +51,10 @@ Les données CRM sont traitées en local. Elles ne passent dans un outil d'IA qu
 
 **Pipeline review agent.** It takes two Salesforce opportunity exports taken one week apart, plus annual targets per sales rep. It then builds:
 - a forecast per rep (won, commit, best case, landing vs. target);
-- data-entry alerts (overdue close dates, no recent activity, empty next step, probability changed by hand, missing amount);
+- data-entry alerts (overdue close dates, no recent activity, empty next step, probability changed by hand, missing amount, unknown stage);
 - a week-over-week pipeline bridge;
 - a meeting note.
 
 The output is an Excel workbook and a note.
 
-**Test bench:** the exports are fictitious and contain planted defects. The review reconciles with the RevOps dashboard of the modeling agent and with the planted defects (9/9 OK). There is no client data, and the agent's code is not published.
+**Test bench:** the exports are fictitious and contain planted defects. The review reconciles with the RevOps dashboard of the modeling agent and with the planted defects (18/18 OK). There is no client data, and the agent's code is not published.

@@ -40,8 +40,8 @@ Principes :
 ## L'exemple
 
 - Données de [`../exemple-2026`](../exemple-2026) : FEC au 31/10/2026, `budget_2026.csv`, `echeancier.csv`. Horizon du 02/11/2026 au 31/01/2027 ; janvier 2027 reprend le budget de janvier 2026, faute de budget 2027.
-- Résultat avec un seuil de 200 k€ : ouverture 118 k€, point bas 178 k€ en semaine 4, semaines 3 et 4 sous le seuil (22 k€ manquent au point bas), fin S13 312 k€. Les 204 k€ de créances en retard sont prévus en semaine 1 : sans leur encaissement, les 13 semaines passent sous le seuil (point bas −27 k€).
-- Défauts plantés retrouvés : deux factures d'Hexa Logistique impayées depuis plus de 90 jours et la créance en litige de Delta Froid de 2025 (71,6 k€ de créances douteuses).
+- Résultat avec un seuil de 200 k€ : ouverture 105 k€, point bas 126 k€ en semaine 4, semaines 3, 4 et 5 sous le seuil (74 k€ manquent au point bas), fin S13 312 k€. Les 204 k€ de créances en retard sont prévus en semaine 1 : sans leur encaissement, les 13 semaines passent sous le seuil (point bas −78 k€).
+- Défauts plantés retrouvés : deux factures d'Hexa Logistique impayées depuis plus de 90 jours et la créance en litige de Delta Froid de 2025 (84,7 k€ de créances douteuses).
 - Une vérification rapproche la prévision du FEC, de l'échéancier et du modèle de budget du portfolio : 11 rapprochements sur 11 sont OK ([résultat](sortie/rapprochement_fec_budget.txt)).
 - Les sorties de l'exemple sont dans [`sortie/`](sortie), dont la [note](<sortie/Trésorerie 13 semaines - Société X 2026-11-02.md>).
 

@@ -23,6 +23,8 @@ Théo Cavalière, M&A, FP&A, RevOps & Salesforce consultant (Synesis Consulting)
 | **Landing forecast** | Year-to-date FEC and budget (or business plan) | Year-end forecast rebased on actuals, with low, central and high scenarios and an export to the business plan | [`atterrissage/`](atterrissage) |
 | **13-week cash forecast** | FEC (open invoices, observed payment terms), budget and payment schedule | Rolling weekly forecast, alerts below the threshold, late and doubtful receivables, levers | [`tresorerie-13-semaines/`](tresorerie-13-semaines) |
 | **Monthly reporting** | Year-to-date FEC and budget | Management pack: KPIs, P&L, cash and commentary, in Excel and PowerPoint | [`reporting-mensuel/`](reporting-mensuel) |
+| **Finance process audit** | FEC (document, entry and validation dates, lettering) | Monthly close speed, booking and validation delays, manual and recurring entries, lettering of customer and supplier accounts, FEC diagnostic anomalies, automation plan ranked by priority. A summary note comes with it | [`audit-processus/`](audit-processus) |
+| **CRM data quality** | Salesforce opportunity exports from several subsidiaries and a validated mapping table | Data quality score out of 100 per subsidiary and for the group (completeness, freshness, consistency, accuracy, dynamics), pipeline bridge, action plan and an extract per subsidiary. Tested on a fictitious group: 134/134 points | [`qualite-crm/`](qualite-crm) |
 | **Salesforce admin** | Written request and specification | Salesforce configuration built and tested in a sandbox, then released to a test org (each batch approved by a human on the second bench). Tested on fictitious orgs: 16/16 requirements, then 65/66 points | [`administration-salesforce/`](administration-salesforce) |
 
 Every output checks itself: each workbook has a controls tab, and its figures are reconciled with reference models. More agents will be added.
@@ -35,7 +37,7 @@ Every output checks itself: each workbook has a controls tab, and its figures ar
 
 ![Monthly reporting: dashboard](<captures/32 - Agent Reporting mensuel - Tableau de bord.png>)
 
-All 39 screenshots are in [`captures/`](captures). The workbooks themselves are in French.
+All 44 screenshots are in [`captures/`](captures). The workbooks themselves are in French.
 
 ## How it works
 

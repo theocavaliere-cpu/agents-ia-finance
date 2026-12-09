@@ -7,4 +7,13 @@ OK  Dates de clôture dépassées   attendu        5  obtenu 5   défaut planté
 OK  Probabilités modifiées       attendu        3  obtenu 3   défaut planté
 OK  Montants non saisis          attendu        2  obtenu 2   défaut planté
 OK  Contrôles                    attendu       OK  obtenu OK   
-9/9 rapprochements OK
+OK  Inactive                     planté 4  recalculé 4  revue 4
+OK  Sans étape                   planté 4  recalculé 4  revue 4
+OK  Nouvelle                     planté 4  recalculé 4  revue 4
+OK  Gagnée                       planté 2  recalculé 2  revue 2
+OK  Perdue                       planté 1  recalculé 1  revue 1
+OK  Étape avancée                planté 4  recalculé 4  revue 4
+OK  Étape reculée                planté 2  recalculé 2  revue 2
+OK  Repoussée                    planté 4  recalculé 4  revue 4
+OK  Montant revu                 planté 3  recalculé 3  revue 3
+18/18 rapprochements OK

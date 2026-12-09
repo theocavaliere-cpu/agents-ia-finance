@@ -1,5 +1,5 @@
-OK  Trésorerie d'ouverture (k€)          attendu     117.66  obtenu 117.66   FEC : solde du compte 512 au 31/10
-OK  Factures clients ouvertes (k€)       attendu     885.67  obtenu 885.67   FEC : solde des comptes 411
+OK  Trésorerie d'ouverture (k€)          attendu     104.59  obtenu 104.59   FEC : solde du compte 512 au 31/10
+OK  Factures clients ouvertes (k€)       attendu     898.74  obtenu 898.74   FEC : solde des comptes 411
 OK  Factures fournisseurs ouvertes (k€)  attendu    -418.59  obtenu -418.59   FEC : solde des comptes 401
 OK  Charges sociales à payer (k€)        attendu      -38.0  obtenu -38   FEC : solde du compte 431
 OK  Impôts et taxes à payer (k€)         attendu       -5.3  obtenu -5.3   FEC : solde du compte 447

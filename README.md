@@ -23,6 +23,8 @@ Théo Cavalière, consultant M&A, FP&A, RevOps et Salesforce (Synesis Consulting
 | **Atterrissage** | FEC de l'exercice en cours et budget (ou business plan) | Prévision de fin d'année recalée sur le réel, en scénarios bas, central et haut, avec un export vers le business plan | [`atterrissage/`](atterrissage) |
 | **Trésorerie à 13 semaines** | FEC (factures ouvertes, délais observés), budget et échéancier | Prévision glissante semaine par semaine, alertes sous le seuil, créances en retard et douteuses, leviers | [`tresorerie-13-semaines/`](tresorerie-13-semaines) |
 | **Reporting mensuel** | FEC de l'exercice en cours et budget | Pack de la direction : indicateurs, compte de résultat, trésorerie et commentaires, sous Excel et sous PowerPoint | [`reporting-mensuel/`](reporting-mensuel) |
+| **Audit des processus financiers** | FEC (dates de pièce, d'écriture et de validation, lettrage) | Vitesse de clôture mensuelle, délais de comptabilisation et de validation, écritures manuelles et récurrentes, lettrage des tiers, anomalies du diagnostic FEC, plan d'automatisation classé par priorité. Une note de synthèse l'accompagne | [`audit-processus/`](audit-processus) |
+| **Qualité des données CRM** | Exports Salesforce des opportunités de plusieurs filiales et table de correspondance validée | Score de qualité sur 100 par filiale et pour le groupe (complétude, fraîcheur, cohérence, exactitude, dynamique), pont du pipeline, plan d'action par filiale et un extrait par filiale. Testé sur un groupe fictif : 134 points sur 134 | [`qualite-crm/`](qualite-crm) |
 | **Administrateur Salesforce** | Demande écrite et cahier des charges | Configuration Salesforce construite et testée en sandbox, puis livrée dans une org de test (avec l'approbation humaine de chaque lot sur le second banc). Testé sur des organisations fictives : 16 exigences sur 16, puis 65 points sur 66 | [`administration-salesforce/`](administration-salesforce) |
 
 Chaque sortie se contrôle elle-même. Chaque classeur a un onglet « Contrôles », et ses chiffres sont rapprochés de modèles de référence. D'autres agents seront ajoutés.
@@ -35,7 +37,7 @@ Chaque sortie se contrôle elle-même. Chaque classeur a un onglet « Contrôles
 
 ![Reporting mensuel : tableau de bord](<captures/32 - Agent Reporting mensuel - Tableau de bord.png>)
 
-Les 39 captures se trouvent dans [`captures/`](captures).
+Les 44 captures se trouvent dans [`captures/`](captures).
 
 ## Comment ça marche
 

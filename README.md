@@ -6,6 +6,8 @@ Les textes du dépôt existent aussi en anglais : cette page en entier, et un r�
 
 Ce dépôt présente les résultats de mes agents, construits avec Claude Code : modélisation financière, analyse et pilotage FP&A, administration Salesforce. Ils automatisent les tâches répétitives, ce qui laisse plus de temps pour l'analyse. Chaque sortie est relue et validée par un humain.
 
+Voir aussi [saas-fpa-models](https://github.com/theocavaliere-cpu/saas-fpa-models) : quatre modèles FP&A sous Excel, en anglais, pour une société SaaS B2B fictive en cybersécurité (ARR sur 3 ans, capacité Sales et Customer Success, effectifs et charges, KPI).
+
 ## Qui suis-je
 
 Théo Cavalière : 5 ans d'analyste M&A chez Oaklins, administrateur Salesforce certifié.

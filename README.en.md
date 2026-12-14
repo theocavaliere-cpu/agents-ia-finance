@@ -6,6 +6,8 @@ All the text in this repository is also available in English: this page in full,
 
 This repository shows what my agents produce. I built them with Claude Code for financial modeling, analysis, FP&A and Salesforce administration. They automate the repetitive parts of the work, which leaves more time for analysis. A human reviews and approves every output.
 
+See also [saas-fpa-models](https://github.com/theocavaliere-cpu/saas-fpa-models): four FP&A models in Excel for a fictitious B2B SaaS company in cybersecurity (3-year ARR, Sales and Customer Success capacity, headcount and opex, KPI pack).
+
 ## About me
 
 Théo Cavalière: 5 years as an M&A analyst at Oaklins, Certified Salesforce Administrator.

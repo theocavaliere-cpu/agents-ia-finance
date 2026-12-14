@@ -2,7 +2,7 @@
 
 Sources : FEC du 01/01/2026 au 31/10/2026 (123456789FEC20261031.txt) et budget mensuel (budget_2026.csv). Montants en k€, charges en négatif ; écart = atterrissage − budget (positif = favorable). Projet établi automatiquement : chaque chiffre est à relire et chaque écart à justifier avec le client.
 
-## Atterrissage central
+## Atterrissage mid
 
 | k€ | Budget | Réel janv.-oct. | Prévision nov.-déc. | Atterrissage | Écart au budget |
 |---|---:|---:|---:|---:|---:|
@@ -17,14 +17,14 @@ Sources : FEC du 01/01/2026 au 31/10/2026 (123456789FEC20261031.txt) et budget m
 
 ## Fourchette
 
-| k€ | Budget | Bas | Central | Haut |
+| k€ | Budget | Bas | Mid | Haut |
 |---|---:|---:|---:|---:|
 | Chiffre d'affaires | 5 565 | 5 403 | 5 464 | 5 524 |
 | Marge brute | 2 749 | 2 665 | 2 695 | 2 725 |
 | EBITDA | 588 | 522 | 548 | 574 |
 | Marge d'EBITDA | 10,6 % | 9,7 % | 10,0 % | 10,4 % |
 
-## Écarts au budget à justifier (atterrissage central, quatre plus importants)
+## Écarts au budget à justifier (atterrissage mid, quatre plus importants)
 
 - Ventes de marchandises : −153,5 k€.
 - Achats de marchandises consommés : +66,5 k€.

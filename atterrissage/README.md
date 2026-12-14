@@ -20,7 +20,7 @@ L'agent recale le prévisionnel sur le réel depuis le début de l'année et est
    - le CA suit le budget, corrigé d'une part (la persistance, 50 % par défaut) de l'écart cumulé constaté ;
    - les coûts variables restent au taux budgété, appliqué à l'activité prévue ;
    - les coûts fixes et les salaires restent au budget.
-3. Il calcule l'atterrissage en trois scénarios. Le central prolonge l'écart constaté ; le bas et le haut appliquent −/+ 5 % au CA des mois restants, et les coûts variables suivent. Tout est comparé au budget.
+3. Il calcule l'atterrissage en trois scénarios. Le scénario mid prolonge l'écart constaté ; le bas et le haut appliquent −/+ 5 % au CA des mois restants, et les coûts variables suivent. Tout est comparé au budget.
 4. Il donne l'atterrissage annuel aux lignes du business plan (CA, achats, sous-traitance, charges externes, impôts et taxes, personnel, EBITDA). Avec `--bp`, il le compare au BP de l'année.
 
 Principes :
@@ -35,7 +35,7 @@ Principes :
 ## L'exemple
 
 - Les données viennent de `../exemple-2026` (FEC et `budget_2026.csv`). Le réel reproduit celui du modèle « Budget et reporting mensuel » du portfolio. Une seule exception, volontaire : un séminaire de juin de 4,8 k€, hors budget (compte 6257).
-- Atterrissage central à fin octobre : CA de 5 464 k€ (−102 k€ par rapport au budget) et EBITDA de 548 k€ (−40 k€). La fourchette d'EBITDA va de 522 k€ à 574 k€.
+- Atterrissage mid à fin octobre : CA de 5 464 k€ (−102 k€ par rapport au budget) et EBITDA de 548 k€ (−40 k€). La fourchette d'EBITDA va de 522 k€ à 574 k€.
 - Une vérification rapproche l'atterrissage de l'onglet Prévision du modèle de budget et du FEC : 12 rapprochements sur 12 sont OK ([résultat](sortie/rapprochement_budget.txt)). La différence du séminaire y est traitée explicitement.
 - Les sorties de l'exemple sont dans [`sortie/`](sortie), dont la [note](<sortie/Atterrissage - Société X 2026-10.md>).
 
@@ -54,6 +54,6 @@ Le traitement se fait en local uniquement. Les écritures d'un client ne passent
 
 ## English summary
 
-**Landing (rolling forecast) agent.** It takes the current year's FEC (the French legal export of accounting entries) up to the last monthly close, plus the monthly budget. Closed months are restated from actuals. Remaining months follow the budget, corrected for the year-to-date revenue variance; variable costs stay at budgeted rates. It gives the year-end landing in three scenarios (low, base, high) against budget, and maps it to the business-plan lines to update the plan. The output is a formula-driven 7-tab Excel workbook plus a draft note for review.
+**Landing (rolling forecast) agent.** It takes the current year's FEC (the French legal export of accounting entries) up to the last monthly close, plus the monthly budget. Closed months are restated from actuals. Remaining months follow the budget, corrected for the year-to-date revenue variance; variable costs stay at budgeted rates. It gives the year-end landing in three scenarios (low, mid, high) against budget, and maps it to the business-plan lines to update the plan. The output is a formula-driven 7-tab Excel workbook plus a draft note for review.
 
 **Test bench:** fictitious company data (FEC January–October 2026 and 2026 budget). A verification step reconciles the landing with the forecast tab of the budget model (12/12 OK). There is no client data.

@@ -55,6 +55,6 @@ Sources : FEC `123456789FEC20261031.txt` (écritures du 01/01 au 31/10/2026), bu
 ## Méthode et limites
 
 - Réel : comptes du FEC rattachés aux postes du budget par leurs préfixes ; comptes d'exploitation sans poste en « charges hors budget ».
-- Atterrissage central : réel des mois clos ; mois restants au budget corrigé de 50 % de l'écart de CA constaté, coûts variables au taux budgété, coûts fixes au budget.
+- Atterrissage mid : réel des mois clos ; mois restants au budget corrigé de 50 % de l'écart de CA constaté, coûts variables au taux budgété, coûts fixes au budget.
 - Trésorerie, créances et dettes : soldes des comptes du FEC en fin de mois, sans écriture d'inventaire complémentaire.
 - Les écarts et anomalies sont des points à justifier, pas des conclusions. Texte à relire avant toute diffusion.

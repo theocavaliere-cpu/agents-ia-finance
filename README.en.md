@@ -2,11 +2,13 @@
 
 [Français](README.md) · **English**
 
+All the text in this repository is also available in English: this page in full, and an English summary at the bottom of each agent page. The financial modeling workbooks and their 21 screenshots are also available in English: [`modelisation-financiere/exemples/EN/`](<modelisation-financiere/exemples/EN>) and [`captures/EN/`](<captures/EN>). The other agents' deliverables can be provided in English on request.
+
 This repository shows what my agents produce. I built them with Claude Code for financial modeling, analysis, FP&A and Salesforce administration. They automate the repetitive parts of the work, which leaves more time for analysis. A human reviews and approves every deliverable.
 
 ## About me
 
-Théo Cavalière, M&A, FP&A, RevOps & Salesforce consultant (Synesis Consulting).
+Théo Cavalière: 5 years as an M&A analyst at Oaklins, Certified Salesforce Administrator.
 
 - 5 years as an M&A analyst at Oaklins (Toulouse): 25+ deals for SMEs and mid-caps, sell-side and buy-side. I built 50+ business plans, as well as LBO and valuation models.
 - Certified Salesforce Administrator.
@@ -20,9 +22,10 @@ Théo Cavalière, M&A, FP&A, RevOps & Salesforce consultant (Synesis Consulting)
 | **FEC diagnostic** | FEC (the French export of all accounting entries) | Financial diagnostic: rebuilt accounts, working capital and payment terms, monthly cash, aged receivables, anomalies to explain, adjusted EBITDA. A summary note comes with it | [`diagnostic-fec/`](diagnostic-fec) |
 | **Pipeline review** | Two Salesforce opportunity exports taken one week apart, plus targets | Weekly review: forecast per sales rep, data-entry alerts, pipeline bridge. A meeting note comes with it | [`revue-pipeline/`](revue-pipeline) |
 | **Budget vs actual** | Year-to-date FEC and monthly budget by line item | Month and year-to-date variances, split into volume, price and new-cost effects. A management commentary comes with it | [`budget-reel/`](budget-reel) |
-| **Landing forecast** | Year-to-date FEC and budget (or business plan) | Year-end forecast rebased on actuals, with low, central and high scenarios and an export to the business plan | [`atterrissage/`](atterrissage) |
+| **Landing forecast** | Year-to-date FEC and budget (or business plan) | Year-end forecast rebased on actuals, with low, mid and high scenarios and an export to the business plan | [`atterrissage/`](atterrissage) |
 | **13-week cash forecast** | FEC (open invoices, observed payment terms), budget and payment schedule | Rolling weekly forecast, alerts below the threshold, late and doubtful receivables, levers | [`tresorerie-13-semaines/`](tresorerie-13-semaines) |
 | **Monthly reporting** | Year-to-date FEC and budget | Management pack: KPIs, P&L, cash and commentary, in Excel and PowerPoint | [`reporting-mensuel/`](reporting-mensuel) |
+| **PowerPoint presentation** | Excel workbook of a business plan or an LBO | Slide plan to approve, then a 16:9 deck where every figure is read from the workbook and traced in a source table, with a scenario comparison | [`restitution-powerpoint/`](restitution-powerpoint) |
 | **Finance process audit** | FEC (document, entry and validation dates, lettering) | Monthly close speed, booking and validation delays, manual and recurring entries, lettering of customer and supplier accounts, FEC diagnostic anomalies, automation plan ranked by priority. A summary note comes with it | [`audit-processus/`](audit-processus) |
 | **CRM data quality** | Salesforce opportunity exports from several subsidiaries and a validated mapping table | Data quality score out of 100 per subsidiary and for the group (completeness, freshness, consistency, accuracy, dynamics), pipeline bridge, action plan and an extract per subsidiary. Tested on a fictitious group: 134/134 points | [`qualite-crm/`](qualite-crm) |
 | **Salesforce admin** | Written request and specification | Salesforce configuration built and tested in a sandbox, then released to a test org (each batch approved by a human on the second bench). Tested on fictitious orgs: 16/16 requirements, then 65/66 points | [`administration-salesforce/`](administration-salesforce) |
@@ -37,7 +40,7 @@ Every output checks itself: each workbook has a controls tab, and its figures ar
 
 ![Monthly reporting: dashboard](<captures/32 - Agent Reporting mensuel - Tableau de bord.png>)
 
-All 44 screenshots are in [`captures/`](captures). The workbooks themselves are in French.
+All 51 screenshots are in [`captures/`](captures), in French. Screenshots 01 to 21 (financial modeling) also exist in English, in [`captures/EN/`](<captures/EN>).
 
 ## How it works
 

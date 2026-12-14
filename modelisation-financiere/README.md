@@ -12,18 +12,18 @@ Il travaille avec Claude Code, en suivant une méthode, une charte et des règle
 
 | Modèle | Contenu | Exemple |
 |---|---|---|
-| Business plan à 5 ans | 3 ans de réalisé (2023-2025) et 5 ans de prévisionnel (2026-2030). Compte de résultat, investissements, financement, bilan et flux de trésorerie sont reliés. 3 scénarios : bas, central, haut | [classeur](<exemples/Portfolio - Business plan.xlsx>) |
-| LBO | Valorisation d'entrée, emplois et ressources, table de capitalisation. Dette senior (tranches A et B, cash sweep), mezzanine PIK, obligations convertibles, covenants. Sortie au choix entre 2028 et 2030 ; répartition OC / AO avec ratchet du management. TRI et multiples, bridge de création de valeur, sensibilités | [classeur](<exemples/Portfolio - LBO.xlsx>) |
-| Valorisation multicritère | DCF (croissance à l'infini et multiple de sortie), coût du capital (MEDAF, bêta réendetté), comparables boursiers et transactions comparables. Synthèse en football field ; sensibilité WACC × croissance | [classeur](<exemples/Portfolio - Valorisation.xlsx>) |
-| Budget et reporting mensuel | Budget mensuel, réel et écarts, analyse volume / taux de la marge, atterrissage (prévision glissante). Plan de trésorerie mensuel avec seuil d'alerte | [classeur](<exemples/Portfolio - Budget et reporting mensuel.xlsx>) |
-| Tableau de bord RevOps | À partir d'un export CRM des opportunités : prises de commandes, atteinte des objectifs, pipeline pondéré, entonnoir, performance par commercial et par source | [classeur](<exemples/Portfolio - Tableau de bord RevOps.xlsx>) |
-| Bibliothèque de graphiques | 12 graphiques réutilisables dans la charte (évolution, bridge, scénarios, entonnoir, football field…), alimentés par les chiffres des modèles | [classeur](<exemples/Bibliothèque de graphiques.xlsx>) |
+| Business plan à 5 ans | 3 ans de réalisé (2023-2025) et 5 ans de prévisionnel (2026-2030). Compte de résultat, investissements, financement, bilan et flux de trésorerie sont reliés. 3 scénarios : bas, mid, haut | [classeur](<exemples/Portfolio - Business plan.xlsx>) · [English](<exemples/EN/Portfolio - Business Plan.xlsx>) |
+| LBO | Valorisation d'entrée, emplois et ressources, table de capitalisation. Dette senior (tranches A et B, cash sweep), mezzanine PIK, obligations convertibles, covenants. Sortie au choix entre 2028 et 2030 ; répartition OC / AO avec ratchet du management. TRI et multiples, bridge de création de valeur, sensibilités | [classeur](<exemples/Portfolio - LBO.xlsx>) · [English](<exemples/EN/Portfolio - LBO.xlsx>) |
+| Valorisation multicritère | DCF (croissance à l'infini et multiple de sortie), coût du capital (MEDAF, bêta réendetté), comparables boursiers et transactions comparables. Synthèse en football field ; sensibilité WACC × croissance | [classeur](<exemples/Portfolio - Valorisation.xlsx>) · [English](<exemples/EN/Portfolio - Valuation.xlsx>) |
+| Budget et reporting mensuel | Budget mensuel, réel et écarts, analyse volume / taux de la marge, atterrissage (prévision glissante). Plan de trésorerie mensuel avec seuil d'alerte | [classeur](<exemples/Portfolio - Budget et reporting mensuel.xlsx>) · [English](<exemples/EN/Portfolio - Budget and Monthly Reporting.xlsx>) |
+| Tableau de bord RevOps | À partir d'un export CRM des opportunités : prises de commandes, atteinte des objectifs, pipeline pondéré, entonnoir, performance par commercial et par source | [classeur](<exemples/Portfolio - Tableau de bord RevOps.xlsx>) · [English](<exemples/EN/Portfolio - RevOps Sales Dashboard.xlsx>) |
+| Bibliothèque de graphiques | 12 graphiques réutilisables dans la charte (évolution, bridge, scénarios, entonnoir, football field…), alimentés par les chiffres des modèles | [classeur](<exemples/Bibliothèque de graphiques.xlsx>) · [English](<exemples/EN/Chart Library.xlsx>) |
 
 ![Business plan : synthèse](<../captures/02 - Business plan - Synthèse.png>)
 
 ![LBO : sortie des investisseurs](<../captures/11 - LBO - Sortie investisseurs.png>)
 
-Les 21 captures des modèles sont dans [`captures/`](../captures), de 01 à 21.
+Les 21 captures des modèles sont dans [`captures/`](../captures), de 01 à 21, et en anglais dans [`captures/EN/`](<../captures/EN>).
 
 ## Contrôles
 
@@ -56,5 +56,7 @@ The models are:
 - a monthly budget and reporting model;
 - a RevOps dashboard;
 - a chart library.
+
+All six workbooks are also available in English, in [`exemples/EN/`](<exemples/EN>), with their screenshots in [`captures/EN/`](<../captures/EN>).
 
 **Test bench:** all workbooks use a fictitious company ("Société X") and contain no client data. Each workbook checks itself, and 52 cross-model reconciliations are all OK. The agent's code is not published.

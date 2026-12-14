@@ -2,9 +2,9 @@
 
 **Français** · [English](README.en.md)
 
-Les textes du dépôt existent aussi en anglais : cette page en entier, et un résumé en anglais en bas de chaque page d'agent. Les classeurs de modélisation financière et leurs 21 captures existent aussi en anglais : [`modelisation-financiere/exemples/EN/`](<modelisation-financiere/exemples/EN>) et [`captures/EN/`](<captures/EN>). Les livrables des autres agents peuvent être fournis en anglais sur demande.
+Les textes du dépôt existent aussi en anglais : cette page en entier, et un résumé en anglais en bas de chaque page d'agent. Les classeurs de modélisation financière et leurs 21 captures existent aussi en anglais : [`modelisation-financiere/exemples/EN/`](<modelisation-financiere/exemples/EN>) et [`captures/EN/`](<captures/EN>). Les sorties des autres agents peuvent être produites en anglais sur demande.
 
-Ce dépôt présente les résultats de mes agents, construits avec Claude Code : modélisation financière, analyse et pilotage FP&A, administration Salesforce. Ils automatisent les tâches répétitives, ce qui laisse plus de temps pour l'analyse. Chaque livrable est relu et validé par un humain.
+Ce dépôt présente les résultats de mes agents, construits avec Claude Code : modélisation financière, analyse et pilotage FP&A, administration Salesforce. Ils automatisent les tâches répétitives, ce qui laisse plus de temps pour l'analyse. Chaque sortie est relue et validée par un humain.
 
 ## Qui suis-je
 
@@ -18,7 +18,7 @@ Théo Cavalière : 5 ans d'analyste M&A chez Oaklins, administrateur Salesforce 
 
 | Agent | Entrée | Sortie | Dossier |
 |---|---|---|---|
-| **Modélisation financière** | Hypothèses, ou comptes historiques du client | Classeurs Excel en formules : business plan (3 états reliés), LBO, valorisation, budget et reporting mensuel, tableau de bord RevOps | [`modelisation-financiere/`](modelisation-financiere) |
+| **Modélisation financière** | Hypothèses, ou comptes historiques de l'entreprise | Classeurs Excel en formules : business plan (3 états reliés), LBO, valorisation, budget et reporting mensuel, tableau de bord RevOps | [`modelisation-financiere/`](modelisation-financiere) |
 | **Diagnostic FEC** | FEC (fichier des écritures comptables) | Diagnostic financier : comptes reconstitués, BFR et délais, trésorerie mensuelle, balance âgée, anomalies à justifier, EBITDA retraité. Une note de synthèse l'accompagne | [`diagnostic-fec/`](diagnostic-fec) |
 | **Revue du pipeline** | Deux exports Salesforce des opportunités, à une semaine d'écart, et les objectifs | Revue hebdomadaire : prévision par commercial, alertes de saisie, bridge du pipeline. Une note de réunion l'accompagne | [`revue-pipeline/`](revue-pipeline) |
 | **Budget vs réel** | FEC de l'exercice en cours et budget mensuel par poste | Écarts du mois et du cumul, décomposés en effet volume, effet prix et nouvelles charges. Un commentaire de gestion l'accompagne | [`budget-reel/`](budget-reel) |
@@ -45,16 +45,16 @@ Les 51 captures se trouvent dans [`captures/`](captures).
 ## Comment ça marche
 
 - Les agents tournent en local, avec Claude Code.
-- Ils partent d'exports standards : FEC, exports Salesforce, budget en CSV, comptes fournis par le client.
+- Ils partent d'exports standards : FEC, exports Salesforce, budget en CSV, comptes historiques.
 - Ils produisent un classeur Excel en formules, avec son mode d'emploi et ses contrôles, et une note de synthèse. Le reporting y ajoute une présentation PowerPoint.
 - Chaque sortie est rapprochée de chiffres de référence, puis relue avant d'être envoyée.
 - Le code des agents n'est pas publié. Ce dépôt montre ce qu'ils produisent sur des données fictives.
 
 ## Données
 
-Ce dépôt est un **banc d'essai sur données fictives**. Tous les exemples portent sur des sociétés inventées (« Société X » ; Klaro et Equinoxe pour l'agent Salesforce, testé dans des organisations de test) et ne contiennent aucune donnée de client. Les données d'entrée des agents de pilotage se trouvent dans [`exemple-2026/`](exemple-2026) : un FEC de janvier à octobre 2026, le budget, l'effectif et l'échéancier.
+Ce dépôt est un **banc d'essai sur données fictives**. Tous les exemples portent sur des sociétés inventées (« Société X » ; Klaro et Equinoxe pour l'agent Salesforce, testé dans des organisations de test) et ne contiennent aucune donnée confidentielle. Les données d'entrée des agents de pilotage se trouvent dans [`exemple-2026/`](exemple-2026) : un FEC de janvier à octobre 2026, le budget, l'effectif et l'échéancier.
 
-En mission, les données du client sont traitées en local. Elles ne passent dans un outil d'IA qu'avec l'accord écrit du client.
+Sur un cas réel, les données sont traitées en local. Elles ne passent dans un outil d'IA qu'avec l'accord écrit de l'entreprise concernée.
 
 ## Licence
 

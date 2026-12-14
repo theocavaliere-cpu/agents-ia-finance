@@ -4,7 +4,7 @@
 
 L'agent prépare la revue hebdomadaire du pipeline commercial à partir de deux exports Salesforce des opportunités, pris à une semaine d'écart. Il produit un classeur Excel et une note pour la réunion.
 
-> **Banc d'essai.** L'exemple porte sur une société fictive, « Société X ». Les commerciaux et les comptes sont inventés, et il n'y a aucune donnée de client. Le code de l'agent n'est pas publié.
+> **Banc d'essai.** L'exemple porte sur une société fictive, « Société X ». Les commerciaux et les comptes sont inventés, et il n'y a aucune donnée confidentielle. Le code de l'agent n'est pas publié.
 
 ## Entrée et sortie
 
@@ -35,9 +35,9 @@ L'onglet Alertes est fait pour être transmis aux commerciaux. Il ne montre à c
 - La revue est rapprochée du tableau de bord RevOps et des défauts plantés : 18 rapprochements sur 18 sont OK ([résultat](sortie/rapprochement_revops.txt)).
 - Les sorties sont dans [`sortie/`](sortie), dont la [note de réunion](<sortie/Revue pipeline - Société X 2026-11-30.md>).
 
-## Données du client
+## Confidentialité des données
 
-Les données CRM sont traitées en local. Elles ne passent dans un outil d'IA qu'avec l'accord écrit du client, et tout est relu avant envoi.
+Les données CRM sont traitées en local. Elles ne passent dans un outil d'IA qu'avec l'accord écrit de l'entreprise, et tout est relu avant envoi.
 
 ## Limites
 
@@ -57,4 +57,4 @@ Les données CRM sont traitées en local. Elles ne passent dans un outil d'IA qu
 
 The output is an Excel workbook and a note.
 
-**Test bench:** the exports are fictitious and contain planted defects. The review reconciles with the RevOps dashboard of the modeling agent and with the planted defects (18/18 OK). There is no client data, and the agent's code is not published.
+**Test bench:** the exports are fictitious and contain planted defects. The review reconciles with the RevOps dashboard of the modeling agent and with the planted defects (18/18 OK). There is no confidential data, and the agent's code is not published.

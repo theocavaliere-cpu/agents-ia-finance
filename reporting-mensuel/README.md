@@ -4,7 +4,7 @@
 
 L'agent part du FEC du mois clos et du budget d'une PME et prépare le reporting du mois pour la direction : un classeur Excel, une présentation PowerPoint et une note. Le commentaire de gestion est un projet rédigé à partir des chiffres, à relire avant diffusion.
 
-> **Banc d'essai.** L'exemple porte sur une société fictive, « Société X », à fin octobre 2026. Il ne contient aucune donnée de client. Le code de l'agent n'est pas publié.
+> **Banc d'essai.** L'exemple porte sur une société fictive, « Société X », à fin octobre 2026. Il ne contient aucune donnée confidentielle. Le code de l'agent n'est pas publié.
 
 ## Entrée et sortie
 
@@ -44,9 +44,9 @@ Principes :
 - Une vérification rapproche le reporting du modèle de budget du portfolio, du FEC et de la présentation : 11 rapprochements sur 11 sont OK ([résultat](sortie/rapprochement_budget.txt)).
 - Les sorties de l'exemple sont dans [`sortie/`](sortie), dont la [note](<sortie/Reporting mensuel - Société X 2026-10.md>).
 
-## Données du client
+## Confidentialité des données
 
-Le traitement se fait en local uniquement. Les écritures d'un client ne passent dans un outil d'IA qu'avec son accord écrit, et tout est relu avant envoi. Ni FEC réel ni reporting de client n'est publié.
+Le traitement se fait en local uniquement. Les écritures d'une entreprise ne passent dans un outil d'IA qu'avec son accord écrit, et tout est relu avant envoi. Aucun FEC réel ni reporting réel n'est publié.
 
 ## Limites
 
@@ -60,4 +60,4 @@ Le traitement se fait en local uniquement. Les écritures d'un client ne passent
 
 **Monthly reporting pack agent.** From a French company's FEC (the legally required export of all accounting entries), its monthly budget by line item and optional headcount, it builds the management reporting of the month: key indicators, income statement for the month, year-to-date and full-year landing versus budget, an EBITDA bridge (volume, price or rate, unbudgeted costs), month-end cash, receivables (DSO, items over 90 days) and payables, plus a draft management commentary. Outputs: a 7-tab Excel workbook, a 7-slide PowerPoint deck with native charts, and a summary note.
 
-**Test bench:** the example is a fictitious company at end of October 2026 with planted issues. A verification step reconciles the pack with the budget model of the portfolio, with the FEC and with the deck (11/11 OK). There is no client data.
+**Test bench:** the example is a fictitious company at end of October 2026 with planted issues. A verification step reconciles the pack with the budget model of the portfolio, with the FEC and with the deck (11/11 OK). There is no confidential data.

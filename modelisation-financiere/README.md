@@ -2,11 +2,11 @@
 
 *English summary at the bottom.*
 
-Cet agent produit des modèles Excel prêts à présenter à un client. Toutes les cellules calculées sont des formules et les hypothèses sont regroupées à gauche. Chaque modèle a son onglet de contrôles.
+Cet agent produit des modèles Excel prêts à présenter. Toutes les cellules calculées sont des formules et les hypothèses sont regroupées à gauche. Chaque modèle a son onglet de contrôles.
 
 Il travaille avec Claude Code, en suivant une méthode, une charte et des règles de modélisation fixées par Théo. Il part de générateurs de référence, qu'il adapte au dossier : hypothèses, lignes, libellés.
 
-> **Banc d'essai.** Les classeurs ci-dessous portent sur une société fictive, « Société X ». Ils ne contiennent aucune donnée de client. Pour une mission, le modèle part des comptes fournis par le client : aucun chiffre réel n'est inventé, et Théo relit tout avant la livraison. Le code de l'agent n'est pas publié.
+> **Banc d'essai.** Les classeurs ci-dessous portent sur une société fictive, « Société X ». Ils ne contiennent aucune donnée confidentielle. Sur un cas réel, le modèle part des comptes de l'entreprise : aucun chiffre réel n'est inventé, et Théo relit tout avant diffusion. Le code de l'agent n'est pas publié.
 
 ## Les modèles
 
@@ -33,10 +33,10 @@ Les 21 captures des modèles sont dans [`captures/`](../captures), de 01 à 21, 
 
 ## Comment l'agent est utilisé
 
-1. Cadrage avec le client, qui fournit ses comptes et un exemple de fichier.
-2. L'agent construit le modèle en formules, dans la charte de Théo ou dans celle du client.
+1. Cadrage du besoin, à partir des comptes et d'un exemple de fichier.
+2. L'agent construit le modèle en formules, dans la charte de Théo ou dans celle de l'entreprise.
 3. Contrôles internes, rapprochements et vérification de quelques valeurs à la main (une ligne de BP, un TRI).
-4. Théo relit, puis livre le classeur avec son mode d'emploi et la note d'hypothèses.
+4. Théo relit le classeur, son mode d'emploi et la note d'hypothèses.
 
 ## Limites
 
@@ -47,7 +47,7 @@ Les 21 captures des modèles sont dans [`captures/`](../captures), de 01 à 21, 
 
 ## English summary
 
-**Financial modeling agent.** It builds client-ready Excel models. Every calculated cell is a formula, assumptions sit on the left, and each workbook has a controls tab. It works with Claude Code, following Théo's method and house style. It starts from reference generators and adapts them to each case.
+**Financial modeling agent.** It builds presentation-ready Excel models. Every calculated cell is a formula, assumptions sit on the left, and each workbook has a controls tab. It works with Claude Code, following Théo's method and house style. It starts from reference generators and adapts them to each case.
 
 The models are:
 - a 5-year business plan with three linked statements and three scenarios;
@@ -59,4 +59,4 @@ The models are:
 
 All six workbooks are also available in English, in [`exemples/EN/`](<exemples/EN>), with their screenshots in [`captures/EN/`](<../captures/EN>).
 
-**Test bench:** all workbooks use a fictitious company ("Société X") and contain no client data. Each workbook checks itself, and 52 cross-model reconciliations are all OK. The agent's code is not published.
+**Test bench:** all workbooks use a fictitious company ("Société X") and contain no confidential data. Each workbook checks itself, and 52 cross-model reconciliations are all OK. The agent's code is not published.

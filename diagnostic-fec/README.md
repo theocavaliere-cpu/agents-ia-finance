@@ -4,7 +4,7 @@
 
 L'agent part du FEC (fichier des écritures comptables) d'une PME et en tire un diagnostic financier : un classeur Excel et une note de synthèse. Il ne lui faut rien d'autre que les écritures.
 
-> **Banc d'essai.** L'exemple fourni est le FEC d'une société fictive, « Société X », sur l'exercice 2025. Il ne contient aucune donnée de client. Le code de l'agent n'est pas publié.
+> **Banc d'essai.** L'exemple fourni est le FEC d'une société fictive, « Société X », sur l'exercice 2025. Il ne contient aucune donnée confidentielle. Le code de l'agent n'est pas publié.
 
 ## Entrée et sortie
 
@@ -39,9 +39,9 @@ Principes :
 - Le diagnostic est rapproché du business plan : 21 rapprochements sur 21 sont OK ([résultat](sortie/rapprochement_bp.txt)).
 - Les sorties de l'exemple sont dans [`sortie/`](sortie), dont la [note](<sortie/Diagnostic FEC - Société X 2025.md>).
 
-## Données du client
+## Confidentialité des données
 
-Le traitement se fait en local uniquement. Les écritures d'un client ne passent dans un outil d'IA qu'avec son accord écrit, et tout est relu avant envoi. Ni FEC réel ni classeur de client n'est publié.
+Le traitement se fait en local uniquement. Les écritures d'une entreprise ne passent dans un outil d'IA qu'avec son accord écrit, et tout est relu avant envoi. Aucun FEC réel ni classeur réel n'est publié.
 
 ## Limites
 
@@ -55,4 +55,4 @@ Le traitement se fait en local uniquement. Les écritures d'un client ne passent
 
 **FEC diagnostic agent.** It starts from a French company's FEC (the legally required export of all accounting entries). From the entries alone, it rebuilds the income statement and balance sheet, then computes working capital and DSO / DPO / DIO, monthly revenue and cash, aged receivables and customer concentration. It also flags anomalies to be explained and proposes EBITDA adjustments. The output is an 11-tab Excel workbook plus a summary note.
 
-**Test bench:** the example is a fictitious company's FEC with 9 planted anomalies. The diagnostic reconciles with the business plan of the modeling agent (21/21 OK). There is no client data, and the agent's code is not published.
+**Test bench:** the example is a fictitious company's FEC with 9 planted anomalies. The diagnostic reconciles with the business plan of the modeling agent (21/21 OK). There is no confidential data, and the agent's code is not published.

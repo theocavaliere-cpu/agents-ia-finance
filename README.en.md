@@ -2,9 +2,9 @@
 
 [Français](README.md) · **English**
 
-All the text in this repository is also available in English: this page in full, and an English summary at the bottom of each agent page. The financial modeling workbooks and their 21 screenshots are also available in English: [`modelisation-financiere/exemples/EN/`](<modelisation-financiere/exemples/EN>) and [`captures/EN/`](<captures/EN>). The other agents' deliverables can be provided in English on request.
+All the text in this repository is also available in English: this page in full, and an English summary at the bottom of each agent page. The financial modeling workbooks and their 21 screenshots are also available in English: [`modelisation-financiere/exemples/EN/`](<modelisation-financiere/exemples/EN>) and [`captures/EN/`](<captures/EN>). The other agents' outputs can be produced in English on request.
 
-This repository shows what my agents produce. I built them with Claude Code for financial modeling, analysis, FP&A and Salesforce administration. They automate the repetitive parts of the work, which leaves more time for analysis. A human reviews and approves every deliverable.
+This repository shows what my agents produce. I built them with Claude Code for financial modeling, analysis, FP&A and Salesforce administration. They automate the repetitive parts of the work, which leaves more time for analysis. A human reviews and approves every output.
 
 ## About me
 
@@ -18,7 +18,7 @@ Théo Cavalière: 5 years as an M&A analyst at Oaklins, Certified Salesforce Adm
 
 | Agent | Input | Output | Folder |
 |---|---|---|---|
-| **Financial modeling** | Assumptions, or the client's historical accounts | Excel workbooks driven by formulas: business plan (three linked statements), LBO, valuation, monthly budget and reporting, RevOps dashboard | [`modelisation-financiere/`](modelisation-financiere) |
+| **Financial modeling** | Assumptions, or the company's historical accounts | Excel workbooks driven by formulas: business plan (three linked statements), LBO, valuation, monthly budget and reporting, RevOps dashboard | [`modelisation-financiere/`](modelisation-financiere) |
 | **FEC diagnostic** | FEC (the French export of all accounting entries) | Financial diagnostic: rebuilt accounts, working capital and payment terms, monthly cash, aged receivables, anomalies to explain, adjusted EBITDA. A summary note comes with it | [`diagnostic-fec/`](diagnostic-fec) |
 | **Pipeline review** | Two Salesforce opportunity exports taken one week apart, plus targets | Weekly review: forecast per sales rep, data-entry alerts, pipeline bridge. A meeting note comes with it | [`revue-pipeline/`](revue-pipeline) |
 | **Budget vs actual** | Year-to-date FEC and monthly budget by line item | Month and year-to-date variances, split into volume, price and new-cost effects. A management commentary comes with it | [`budget-reel/`](budget-reel) |
@@ -45,16 +45,16 @@ All 51 screenshots are in [`captures/`](captures), in French. Screenshots 01 to 
 ## How it works
 
 - The agents run locally, with Claude Code.
-- They start from standard exports: FEC, Salesforce exports, a CSV budget, or accounts supplied by the client.
+- They start from standard exports: FEC, Salesforce exports, a CSV budget, or historical accounts.
 - They produce an Excel workbook driven by formulas, with a user guide and controls, plus a summary note. The reporting agent adds a PowerPoint deck.
 - Every output is reconciled with reference figures, then reviewed before it is sent.
 - The agents' code is not published. This repository shows what they produce on fictitious data.
 
 ## Data
 
-This repository is a **test bench on fictitious data**. Every example uses made-up companies ("Société X"; Klaro and Equinoxe for the Salesforce agent, tested in test orgs) and contains no client data. The inputs of the FP&A agents are in [`exemple-2026/`](exemple-2026): a FEC from January to October 2026, the budget, the headcount and the payment schedule.
+This repository is a **test bench on fictitious data**. Every example uses made-up companies ("Société X"; Klaro and Equinoxe for the Salesforce agent, tested in test orgs) and contains no confidential data. The inputs of the FP&A agents are in [`exemple-2026/`](exemple-2026): a FEC from January to October 2026, the budget, the headcount and the payment schedule.
 
-On client work, the data stays on a local machine. It goes into an AI tool only with the client's written consent.
+On a real case, the data stays on a local machine. It goes into an AI tool only with the written consent of the company concerned.
 
 ## License
 

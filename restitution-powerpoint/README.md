@@ -4,7 +4,7 @@
 
 Cet agent prépare la présentation d'une réunion de restitution d'un business plan ou d'un LBO. Il part du classeur Excel du modèle, qu'il ne modifie jamais. Chaque chiffre affiché est lu dans le classeur et tracé dans une table des sources.
 
-> **Banc d'essai.** Les exemples portent sur la société fictive « Société X », celle des classeurs de [modélisation financière](../modelisation-financiere). Ils ne contiennent aucune donnée de client. Le code de l'agent n'est pas publié.
+> **Banc d'essai.** Les exemples portent sur la société fictive « Société X », celle des classeurs de [modélisation financière](../modelisation-financiere). Ils ne contiennent aucune donnée confidentielle. Le code de l'agent n'est pas publié.
 
 ## Entrée et sortie
 
@@ -53,4 +53,4 @@ Un banc d'essai lance l'agent sur des copies du business plan et du LBO : change
 
 **Rules:** the workbook must work first (an Excel error, an empty source cell or a failed check stops the agent at the plan, with the list of issues). Every figure is read from the workbook; the only calculations are the changes quoted in titles ("2.7x in 5 years") and the number of tests in the checks, each traced in the source table and recomputed by the test bench. A breached covenant or a failed result test is shown in red, on a slide that cannot be removed. A negative IRR adds a "negative return" slide.
 
-**Test bench:** the examples use the fictitious "Société X" and contain no client data. An independent checker reconciles every figure shown with its cell and recomputes the title calculations, and PowerPoint measures text overflow: 554 checks out of 554 on the last run. The agent's code is not published. The decks are in French.
+**Test bench:** the examples use the fictitious "Société X" and contain no confidential data. An independent checker reconciles every figure shown with its cell and recomputes the title calculations, and PowerPoint measures text overflow: 554 checks out of 554 on the last run. The agent's code is not published. The decks are in French.

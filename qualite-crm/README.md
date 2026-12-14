@@ -4,7 +4,7 @@
 
 L'agent mesure la qualité des données d'opportunités d'un groupe à plusieurs filiales, chacune avec sa propre instance Salesforce. Les exports sont ramenés à un référentiel commun, puis l'agent produit un score sur 100 par filiale, un plan d'action et un extrait pour chaque filiale.
 
-> **Banc d'essai.** L'exemple porte sur un groupe fictif, « Groupe X », avec quatre filiales (FR, US, DE, ES). Les commerciaux et les comptes sont inventés, et il n'y a aucune donnée de client. Le code de l'agent n'est pas publié.
+> **Banc d'essai.** L'exemple porte sur un groupe fictif, « Groupe X », avec quatre filiales (FR, US, DE, ES). Les commerciaux et les comptes sont inventés, et il n'y a aucune donnée confidentielle. Le code de l'agent n'est pas publié.
 
 ## Entrée et sortie
 
@@ -41,9 +41,9 @@ Les actions portent sur les données, jamais sur les personnes. Chaque filiale n
 
 Quatre filiales fictives aux exports différents (en-têtes, formats de date, devises) : 134 points sur 134, notés par un vérificateur indépendant, dont 20 pièges et 3 cas où l'analyse doit s'arrêter.
 
-## Données du client
+## Confidentialité des données
 
-Les données CRM sont traitées en local. Elles ne passent dans un outil d'IA qu'avec l'accord écrit du client. Les noms des commerciaux sont des données personnelles : le classeur complet reste en local, et chaque filiale ne reçoit que son extrait, après relecture.
+Les données CRM sont traitées en local. Elles ne passent dans un outil d'IA qu'avec l'accord écrit de l'entreprise. Les noms des commerciaux sont des données personnelles : le classeur complet reste en local, et chaque filiale ne reçoit que son extrait, après relecture.
 
 ## Limites
 
@@ -57,4 +57,4 @@ Les données CRM sont traitées en local. Elles ne passent dans un outil d'IA qu
 
 **CRM data quality agent.** It measures the quality of opportunity data across a group whose subsidiaries each run their own Salesforce instance. A validated mapping table (stages, headers, currencies, owners, date formats) brings every export to a common model, with amounts converted to euros; nothing is guessed. The agent then computes 12 indicators over five dimensions (completeness, freshness, consistency, accuracy, dynamics), a score out of 100 per subsidiary and for the group, a pipeline bridge, and up to 5 actions per subsidiary above the threshold, with owner and due date. The output is a 9-tab Excel workbook, an extract per subsidiary and a summary note.
 
-**Test bench:** four fictitious subsidiaries with different exports: 134/134 points, scored by an independent checker, including 20 traps and 3 cases where the analysis must stop. There is no client data, and the agent's code is not published.
+**Test bench:** four fictitious subsidiaries with different exports: 134/134 points, scored by an independent checker, including 20 traps and 3 cases where the analysis must stop. There is no confidential data, and the agent's code is not published.

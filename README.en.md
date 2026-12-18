@@ -2,7 +2,7 @@
 
 [Français](README.md) · **English**
 
-All the text in this repository is also available in English: this page in full, and an English summary at the bottom of each agent page. The financial modeling workbooks and their 21 screenshots are also available in English: [`modelisation-financiere/exemples/EN/`](<modelisation-financiere/exemples/EN>) and [`captures/EN/`](<captures/EN>). The other agents' outputs can be produced in English on request.
+All the text in this repository is also available in English: this page in full, and an English summary at the bottom of each agent page. The financial modeling workbooks are also available in English, in [`modelisation-financiere/exemples/EN/`](<modelisation-financiere/exemples/EN>), and so are 41 of the 51 screenshots, in [`captures/EN/`](<captures/EN>). The other agents' workbooks can be produced in English on request.
 
 This repository shows what my agents produce. I built them with Claude Code for financial modeling, analysis, FP&A and Salesforce administration. They automate the repetitive parts of the work, which leaves more time for analysis. A human reviews and approves every output.
 
@@ -34,15 +34,15 @@ Théo Cavalière: 5 years as an M&A analyst at Oaklins, Certified Salesforce Adm
 
 Every output checks itself: each workbook has a controls tab, and its figures are reconciled with reference models. More agents will be added.
 
-![Business plan: income statement](<captures/03 - Business plan - Compte de résultat.png>)
+![Business plan: income statement](<captures/EN/03 - Business Plan - Income Statement.png>)
 
-![FEC diagnostic: summary](<captures/22 - Agent Diagnostic FEC - Synthèse.png>)
+![FEC diagnostic: summary](<captures/EN/22 - Agent FEC Diagnostic - Summary.png>)
 
-![13-week cash forecast: summary](<captures/30 - Agent Trésorerie 13 semaines - Synthèse.png>)
+![13-week cash forecast: summary](<captures/EN/30 - Agent 13-Week Cash Forecast - Summary.png>)
 
-![Monthly reporting: dashboard](<captures/32 - Agent Reporting mensuel - Tableau de bord.png>)
+![Monthly reporting: dashboard](<captures/EN/32 - Agent Monthly Reporting - Dashboard.png>)
 
-All 51 screenshots are in [`captures/`](captures), in French. Screenshots 01 to 21 (financial modeling) also exist in English, in [`captures/EN/`](<captures/EN>).
+All 51 screenshots are in [`captures/`](captures), in French. 41 of them also exist in English, in [`captures/EN/`](<captures/EN>): 01 to 38 and 40 to 42.
 
 ## How it works
 

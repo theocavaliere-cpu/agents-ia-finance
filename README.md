@@ -2,7 +2,7 @@
 
 **Français** · [English](README.en.md)
 
-Les textes du dépôt existent aussi en anglais : cette page en entier, et un résumé en anglais en bas de chaque page d'agent. Les classeurs de modélisation financière et leurs 21 captures existent aussi en anglais : [`modelisation-financiere/exemples/EN/`](<modelisation-financiere/exemples/EN>) et [`captures/EN/`](<captures/EN>). Les sorties des autres agents peuvent être produites en anglais sur demande.
+Les textes du dépôt existent aussi en anglais : cette page en entier, et un résumé en anglais en bas de chaque page d'agent. Les classeurs de modélisation financière existent aussi en anglais, dans [`modelisation-financiere/exemples/EN/`](<modelisation-financiere/exemples/EN>), ainsi que 41 des 51 captures, dans [`captures/EN/`](<captures/EN>). Les classeurs des autres agents peuvent être produits en anglais sur demande.
 
 Ce dépôt présente les résultats de mes agents, construits avec Claude Code : modélisation financière, analyse et pilotage FP&A, administration Salesforce. Ils automatisent les tâches répétitives, ce qui laisse plus de temps pour l'analyse. Chaque sortie est relue et validée par un humain.
 

@@ -2,7 +2,7 @@
 
 **Français** · [English](README.en.md)
 
-Les textes du dépôt existent aussi en anglais : cette page en entier, et un résumé en anglais en bas de chaque page d'agent. Les classeurs de modélisation financière existent aussi en anglais, dans [`modelisation-financiere/exemples/EN/`](<modelisation-financiere/exemples/EN>), ainsi que 41 des 51 captures, dans [`captures/EN/`](<captures/EN>). Les classeurs des autres agents peuvent être produits en anglais sur demande.
+Les textes du dépôt existent aussi en anglais : cette page en entier, et un résumé en anglais en bas de chaque page d'agent. Les classeurs de modélisation financière existent aussi en anglais, dans [`modelisation-financiere/exemples/EN/`](<modelisation-financiere/exemples/EN>), ainsi que 45 des 55 captures, dans [`captures/EN/`](<captures/EN>). Les classeurs des autres agents peuvent être produits en anglais sur demande.
 
 Ce dépôt présente les résultats de mes agents, construits avec Claude Code : modélisation financière, analyse et pilotage FP&A, administration Salesforce. Ils automatisent les tâches répétitives, ce qui laisse plus de temps pour l'analyse. Chaque sortie est relue et validée par un humain.
 
@@ -20,7 +20,7 @@ Théo Cavalière : 5 ans d'analyste M&A chez Oaklins, administrateur Salesforce 
 
 | Agent | Entrée | Sortie | Dossier |
 |---|---|---|---|
-| **Modélisation financière** | Hypothèses, ou comptes historiques de l'entreprise | Classeurs Excel en formules : business plan (3 états reliés), LBO, valorisation, budget et reporting mensuel, tableau de bord RevOps | [`modelisation-financiere/`](modelisation-financiere) |
+| **Modélisation financière** | Hypothèses, ou comptes historiques de l'entreprise | Classeurs Excel en formules : business plan (3 états reliés), LBO, valorisation, budget et reporting mensuel, tableau de bord RevOps, achats et stocks retail | [`modelisation-financiere/`](modelisation-financiere) |
 | **Diagnostic FEC** | FEC (fichier des écritures comptables) | Diagnostic financier : comptes reconstitués, BFR et délais, trésorerie mensuelle, balance âgée, anomalies à justifier, EBITDA retraité. Une note de synthèse l'accompagne | [`diagnostic-fec/`](diagnostic-fec) |
 | **Revue du pipeline** | Deux exports Salesforce des opportunités, à une semaine d'écart, et les objectifs | Revue hebdomadaire : prévision par commercial, alertes de saisie, bridge du pipeline. Une note de réunion l'accompagne | [`revue-pipeline/`](revue-pipeline) |
 | **Budget vs réel** | FEC de l'exercice en cours et budget mensuel par poste | Écarts du mois et du cumul, décomposés en effet volume, effet prix et nouvelles charges. Un commentaire de gestion l'accompagne | [`budget-reel/`](budget-reel) |
@@ -42,7 +42,7 @@ Chaque sortie se contrôle elle-même. Chaque classeur a un onglet « Contrôles
 
 ![Reporting mensuel : tableau de bord](<captures/32 - Agent Reporting mensuel - Tableau de bord.png>)
 
-Les 51 captures se trouvent dans [`captures/`](captures).
+Les 55 captures se trouvent dans [`captures/`](captures).
 
 ## Comment ça marche
 
@@ -54,7 +54,7 @@ Les 51 captures se trouvent dans [`captures/`](captures).
 
 ## Données
 
-Ce dépôt est un **banc d'essai sur données fictives**. Tous les exemples portent sur des sociétés inventées (« Société X » ; Klaro et Equinoxe pour l'agent Salesforce, testé dans des organisations de test) et ne contiennent aucune donnée confidentielle. Les données d'entrée des agents de pilotage se trouvent dans [`exemple-2026/`](exemple-2026) : un FEC de janvier à octobre 2026, le budget, l'effectif et l'échéancier.
+Ce dépôt est un **banc d'essai sur données fictives**. Tous les exemples portent sur des sociétés inventées (« Société X », « Magasin X » pour le modèle retail ; Klaro et Equinoxe pour l'agent Salesforce, testé dans des organisations de test) et ne contiennent aucune donnée confidentielle. Les données d'entrée des agents de pilotage se trouvent dans [`exemple-2026/`](exemple-2026) : un FEC de janvier à octobre 2026, le budget, l'effectif et l'échéancier.
 
 Sur un cas réel, les données sont traitées en local. Elles ne passent dans un outil d'IA qu'avec l'accord écrit de l'entreprise concernée.
 

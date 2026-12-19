@@ -2,7 +2,7 @@
 
 [Français](README.md) · **English**
 
-All the text in this repository is also available in English: this page in full, and an English summary at the bottom of each agent page. The financial modeling workbooks are also available in English, in [`modelisation-financiere/exemples/EN/`](<modelisation-financiere/exemples/EN>), and so are 41 of the 51 screenshots, in [`captures/EN/`](<captures/EN>). The other agents' workbooks can be produced in English on request.
+All the text in this repository is also available in English: this page in full, and an English summary at the bottom of each agent page. The financial modeling workbooks are also available in English, in [`modelisation-financiere/exemples/EN/`](<modelisation-financiere/exemples/EN>), and so are 45 of the 55 screenshots, in [`captures/EN/`](<captures/EN>). The other agents' workbooks can be produced in English on request.
 
 This repository shows what my agents produce. I built them with Claude Code for financial modeling, analysis, FP&A and Salesforce administration. They automate the repetitive parts of the work, which leaves more time for analysis. A human reviews and approves every output.
 
@@ -20,7 +20,7 @@ Théo Cavalière: 5 years as an M&A analyst at Oaklins, Certified Salesforce Adm
 
 | Agent | Input | Output | Folder |
 |---|---|---|---|
-| **Financial modeling** | Assumptions, or the company's historical accounts | Excel workbooks driven by formulas: business plan (three linked statements), LBO, valuation, monthly budget and reporting, RevOps dashboard | [`modelisation-financiere/`](modelisation-financiere) |
+| **Financial modeling** | Assumptions, or the company's historical accounts | Excel workbooks driven by formulas: business plan (three linked statements), LBO, valuation, monthly budget and reporting, RevOps dashboard, retail buying and inventory | [`modelisation-financiere/`](modelisation-financiere) |
 | **FEC diagnostic** | FEC (the French export of all accounting entries) | Financial diagnostic: rebuilt accounts, working capital and payment terms, monthly cash, aged receivables, anomalies to explain, adjusted EBITDA. A summary note comes with it | [`diagnostic-fec/`](diagnostic-fec) |
 | **Pipeline review** | Two Salesforce opportunity exports taken one week apart, plus targets | Weekly review: forecast per sales rep, data-entry alerts, pipeline bridge. A meeting note comes with it | [`revue-pipeline/`](revue-pipeline) |
 | **Budget vs actual** | Year-to-date FEC and monthly budget by line item | Month and year-to-date variances, split into volume, price and new-cost effects. A management commentary comes with it | [`budget-reel/`](budget-reel) |
@@ -42,7 +42,7 @@ Every output checks itself: each workbook has a controls tab, and its figures ar
 
 ![Monthly reporting: dashboard](<captures/EN/32 - Agent Monthly Reporting - Dashboard.png>)
 
-All 51 screenshots are in [`captures/`](captures), in French. 41 of them also exist in English, in [`captures/EN/`](<captures/EN>): 01 to 38 and 40 to 42.
+All 55 screenshots are in [`captures/`](captures), in French. 45 of them also exist in English, in [`captures/EN/`](<captures/EN>): 01 to 38, 40 to 42 and 52 to 55.
 
 ## How it works
 
@@ -54,7 +54,7 @@ All 51 screenshots are in [`captures/`](captures), in French. 41 of them also ex
 
 ## Data
 
-This repository is a **test bench on fictitious data**. Every example uses made-up companies ("Société X"; Klaro and Equinoxe for the Salesforce agent, tested in test orgs) and contains no confidential data. The inputs of the FP&A agents are in [`exemple-2026/`](exemple-2026): a FEC from January to October 2026, the budget, the headcount and the payment schedule.
+This repository is a **test bench on fictitious data**. Every example uses made-up companies ("Société X", "Store X" for the retail model; Klaro and Equinoxe for the Salesforce agent, tested in test orgs) and contains no confidential data. The inputs of the FP&A agents are in [`exemple-2026/`](exemple-2026): a FEC from January to October 2026, the budget, the headcount and the payment schedule.
 
 On a real case, the data stays on a local machine. It goes into an AI tool only with the written consent of the company concerned.
 

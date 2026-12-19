@@ -6,7 +6,7 @@ Cet agent produit des modèles Excel prêts à présenter. Toutes les cellules c
 
 Il travaille avec Claude Code, en suivant une méthode, une charte et des règles de modélisation fixées par Théo. Il part de générateurs de référence, qu'il adapte au dossier : hypothèses, lignes, libellés.
 
-> **Banc d'essai.** Les classeurs ci-dessous portent sur une société fictive, « Société X ». Ils ne contiennent aucune donnée confidentielle. Sur un cas réel, le modèle part des comptes de l'entreprise : aucun chiffre réel n'est inventé, et Théo relit tout avant diffusion. Le code de l'agent n'est pas publié.
+> **Banc d'essai.** Les classeurs ci-dessous portent sur des sociétés fictives : « Société X » et, pour le retail, « Magasin X ». Ils ne contiennent aucune donnée confidentielle. Sur un cas réel, le modèle part des comptes de l'entreprise : aucun chiffre réel n'est inventé, et Théo relit tout avant diffusion. Le code de l'agent n'est pas publié.
 
 ## Les modèles
 
@@ -17,13 +17,14 @@ Il travaille avec Claude Code, en suivant une méthode, une charte et des règle
 | Valorisation multicritère | DCF (croissance à l'infini et multiple de sortie), coût du capital (MEDAF, bêta réendetté), comparables boursiers et transactions comparables. Synthèse en football field ; sensibilité WACC × croissance | [classeur](<exemples/Portfolio - Valorisation.xlsx>) · [English](<exemples/EN/Portfolio - Valuation.xlsx>) |
 | Budget et reporting mensuel | Budget mensuel, réel et écarts, analyse volume / taux de la marge, atterrissage (prévision glissante). Plan de trésorerie mensuel avec seuil d'alerte | [classeur](<exemples/Portfolio - Budget et reporting mensuel.xlsx>) · [English](<exemples/EN/Portfolio - Budget and Monthly Reporting.xlsx>) |
 | Tableau de bord RevOps | À partir d'un export CRM des opportunités : prises de commandes, atteinte des objectifs, pipeline pondéré, entonnoir, performance par commercial et par source | [classeur](<exemples/Portfolio - Tableau de bord RevOps.xlsx>) · [English](<exemples/EN/Portfolio - RevOps Sales Dashboard.xlsx>) |
+| Achats et stocks retail | Grand magasin fictif : 4 départements, 12 marques. Bilan de la saison close (ventes face au budget, démarque, écoulement, marge, stock final, orientation par marque), suivi mensuel du stock et de la couverture, enveloppe d'achat de la saison suivante (open to buy), commandes engagées et reste à engager | [classeur](<exemples/Portfolio - Achats et stocks retail.xlsx>) · [English](<exemples/EN/Portfolio - Retail Buying and Inventory.xlsx>) |
 | Bibliothèque de graphiques | 12 graphiques réutilisables dans la charte (évolution, bridge, scénarios, entonnoir, football field…), alimentés par les chiffres des modèles | [classeur](<exemples/Bibliothèque de graphiques.xlsx>) · [English](<exemples/EN/Chart Library.xlsx>) |
 
 ![Business plan : synthèse](<../captures/02 - Business plan - Synthèse.png>)
 
 ![LBO : sortie des investisseurs](<../captures/11 - LBO - Sortie investisseurs.png>)
 
-Les 21 captures des modèles sont dans [`captures/`](../captures), de 01 à 21, et en anglais dans [`captures/EN/`](<../captures/EN>).
+Les 25 captures des modèles sont dans [`captures/`](../captures), de 01 à 21 et de 52 à 55 pour le retail, et en anglais dans [`captures/EN/`](<../captures/EN>).
 
 ## Contrôles
 
@@ -55,8 +56,9 @@ The models are:
 - a multi-method valuation: DCF, WACC, trading and transaction comparables, football field;
 - a monthly budget and reporting model;
 - a RevOps dashboard;
+- a retail buying and inventory model for a department store: season review by brand, monthly stock tracking, open to buy;
 - a chart library.
 
-All six workbooks are also available in English, in [`exemples/EN/`](<exemples/EN>), with their screenshots in [`captures/EN/`](<../captures/EN>).
+All seven workbooks are also available in English, in [`exemples/EN/`](<exemples/EN>), with their screenshots in [`captures/EN/`](<../captures/EN>).
 
-**Test bench:** all workbooks use a fictitious company ("Société X") and contain no confidential data. Each workbook checks itself, and 52 cross-model reconciliations are all OK. The agent's code is not published.
+**Test bench:** all workbooks use fictitious companies ("Société X", and "Store X" for retail) and contain no confidential data. Each workbook checks itself, and 52 cross-model reconciliations are all OK. The agent's code is not published.

@@ -8,6 +8,8 @@ This repository shows what my agents produce. I built them with Claude Code for 
 
 See also [saas-fpa-models](https://github.com/theocavaliere-cpu/saas-fpa-models): four FP&A models in Excel for a fictitious B2B SaaS company in cybersecurity (3-year ARR, Sales and Customer Success capacity, headcount and opex, KPI pack).
 
+27-page PDF overview: [portfolio showcase](<vitrine/EN/Portfolio showcase - Théo Cavalière.pdf>) · [Français](<vitrine/Vitrine portfolio - Théo Cavalière.pdf>).
+
 ## About me
 
 Théo Cavalière: 5 years as an M&A analyst at Oaklins, Certified Salesforce Administrator.
